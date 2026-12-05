@@ -1,0 +1,22 @@
+Evelyn (revival) hires picks, 2026-12-05. Same-seed 2x hires fix from each draft own prompt/negative/seed (R-ESRGAN 4x+ Anime6B,
+30 hires steps), no ADetailer, no relight, no PhotoMosh, no border. JPG q90, max 1600 px long side. "top" pick = card-t03.
+
+evelyn-card-t03.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-card-t03.png | hires 1664x2432 | denoise 0.25 | redo: none
+evelyn-portrait-t04.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-portrait-t04.png | hires 1664x2432 | denoise 0.25 | redo: none
+evelyn-about-t03.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-about-t03.png | hires 1664x2432 | denoise 0.25 | redo: none
+evelyn-cast-celeste-t02.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-cast-celeste-t02.png | hires 1664x2432 | denoise 0.25 | redo: none
+evelyn-cast-helen-t02.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-cast-helen-t02.png | hires 1664x2432 | denoise 0.25 | redo: none
+evelyn-cast-declan-t05.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-cast-declan-t05.png | hires 1664x2432 | denoise 0.25 | redo: none
+evelyn-cast-jonah-t01.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-cast-jonah-t01.png | hires 1664x2432 | denoise 0.25 | redo: none | MIRRORED after hires
+evelyn-song-t01.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-song-t01.png | hires 2048x2048 | denoise 0.25 | redo: none
+evelyn-gallery-t03.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-gallery-t03.png | hires 1664x2432 | denoise 0.25 | redo: none
+evelyn-gallery-t04.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-gallery-t04.png | hires 1664x2432 | denoise 0.25 | redo: none
+evelyn-gallery-t05.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-gallery-t05.png | hires 1664x2432 | denoise 0.25 | redo: none
+evelyn-gallery-t07.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-gallery-t07.png | hires 1664x2432 | denoise 0.25 | redo: none
+evelyn-gallery-t10.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-gallery-t10.png | hires 1664x2432 | denoise 0.25 | redo: none
+evelyn-gallery-t12.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-gallery-t12.png | hires 1664x2432 | denoise 0.25 | redo: none
+evelyn-gallery-t14.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-gallery-t14.png | hires 1664x2432 | denoise 0.25 | redo: none
+evelyn-gallery-t15.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-gallery-t15.png | hires 1664x2432 | denoise 0.25 | redo: none
+evelyn-gallery-t17.jpg | source 2026-12-04/Evelyn revival r01 picks/evelyn-gallery-t17.png | hires 1664x2432 | denoise 0.25 | redo: none
+evelyn-thumb-r03-c05-s3.jpg | source 2026-12-04/Evelyn revival r03 thumbs/evelyn-thumb-r03-c05-s3.png | hires 2048x2048 | denoise 0.25 | redo: none
+thumb-full.png | full-size hires of evelyn-thumb-r03-c05-s3 (2048x2048) | denoise 0.25 | redo: none
