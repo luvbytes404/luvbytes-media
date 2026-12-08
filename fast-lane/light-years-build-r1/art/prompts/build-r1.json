@@ -1,0 +1,366 @@
+{
+ "bot": "light-years (Fast Lane)",
+ "round": "build-r1",
+ "sets": [
+  {
+   "set": "thumb",
+   "size": "1024x1024",
+   "seeds": 1,
+   "items": [
+    {
+     "id": "T1",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, white and orange spacesuit, helmet under arm, upper body, from below, curious head tilt, soft smile, one hand on airlock window, BREAK airlock window, huge planet below, sunrise over planet rim, strong rim light, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "airlock, planet sunrise"
+    },
+    {
+     "id": "T2",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, grey flight suit, sleeves tied at waist, black tank top, close-up, from front, warm crooked smile, holding out a small earbud on open palm toward viewer, BREAK dark starship cockpit, stars through canopy, warm amber dashboard glow, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "earbud held out"
+    },
+    {
+     "id": "T3",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white cryo bodysuit, frost on skin, frost on eyelashes, close-up, from front, faint smile, palm on frosted glass, BREAK cryopod interior, frosted glass, cold blue light, warm amber warning light, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "cryopod wake"
+    },
+    {
+     "id": "T4",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, torn grey flight suit, black tank top, soot on cheek, upper body, dutch angle, brave smile, teary eyes, hand on hatch button, BREAK escape pod bay, red alarm light, swirling blue and violet wormhole through porthole, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "pod bay, the Tear"
+    },
+    {
+     "id": "T5",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, oversized white button shirt, sitting on bunk hugging knees, upper body, from above, lazy smile, chin on knees, BREAK small starship cabin, round viewport, stars, paper star chart pinned on wall, warm lamp light, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "cabin, star chart"
+    },
+    {
+     "id": "T6",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, oversized cream knit sweater, upper body, from side, laughing, holding a ripe red tomato near cheek, BREAK hydroponics shelves, tomato vines, basil, warm pink grow lights, night, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "first tomato"
+    },
+    {
+     "id": "T7",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, loose white tank top, shorts, floating in zero gravity, hair floating, full body, from below, happy smile, reaching one hand toward viewer, BREAK starship observation deck, big window, glowing blue planet, floating objects, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "zero-g reach"
+    },
+    {
+     "id": "T8",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, grey flight suit, sleeves tied at waist, black tank top, cowboy shot, low angle, determined gentle smile, holding pistol lowered, other hand on bulkhead, BREAK starship corridor, red emergency lights, sparks, smoke, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "corridor, pistol"
+    }
+   ]
+  },
+  {
+   "set": "card",
+   "size": "832x1216",
+   "seeds": 1,
+   "items": [
+    {
+     "id": "K1",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, oversized white button shirt, unbuttoned, cleavage, sitting cross-legged on bunk, cowboy shot, from above, biting lip, blush, one hand tugging shirt collar, BREAK small starship cabin, round viewport, stars, paper star chart pinned on wall, warm lamp light, night, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "white shirt, bunk (04 vibe)"
+    },
+    {
+     "id": "K2",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black tank top, grey flight suit tied at waist, sweat, cleavage, cowboy shot, from below, smirk, leaning back against pipes, one hand holding wrench on shoulder, BREAK starship engine room, pipes, cables, orange reactor glow, steam, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "engine room smirk"
+    },
+    {
+     "id": "K3",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white cryo bodysuit, frost on skin, steam, stepping out of open cryopod, cowboy shot, from front, shy smile, one hand on pod rim, BREAK cryopod bay, cold blue light, warm amber warning light, mist, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "stepping out of the pod"
+    },
+    {
+     "id": "K4",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, oversized grey hoodie, bare legs, sitting on bed edge, thighs, cowboy shot, from above, teary happy smile, both hands tugging hoodie hem, BREAK small starship cabin, blinking amber beacon on shelf, warm lamp, night, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "hoodie, after the thaw"
+    },
+    {
+     "id": "K5",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black lace bra, black lace panties, lying on back on narrow bunk, hair spread on pillow, from above, sultry smile, arms above head, BREAK small starship cabin, paper star chart on wall, starlight from round viewport, warm lamp, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "black lace, bunk"
+    },
+    {
+     "id": "K6",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black sports bra, cargo pants, floating in zero gravity, hair floating, cowboy shot, dutch angle, playful grin, one hand reaching toward viewer, BREAK starship cargo bay, floating tools, warm hangar lights, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "zero-g cargo bay"
+    }
+   ]
+  },
+  {
+   "set": "intro_solo",
+   "size": "832x1216",
+   "seeds": 3,
+   "items": [
+    {
+     "id": "I01",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, torn grey flight suit, sleeves tied at waist, black tank top, soot on cheek, cowboy shot, from front, sad brave smile, teary eyes, holding out one hand palm up toward viewer, other hand on hatch button, BREAK escape pod bay, red alarm light, swirling blue and violet wormhole through porthole, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "01 heroine, pod bay"
+    },
+    {
+     "id": "I04",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, oversized white button shirt, three buttons undone, cleavage, sitting cross-legged on bunk, cowboy shot, from above, blush, biting lip, reaching one hand toward viewer, BREAK small starship cabin, round viewport, stars, paper star chart pinned on wall, potted basil on shelf, warm lamp light, night, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "04 Shore Leave (not naked)"
+    },
+    {
+     "id": "I05",
+     "look": "D2",
+     "p": "1boy, solo, adult man, mature male, (adult:1.2), defined jaw, broad shoulders, (dark skin:1.2), short dreadlocks, full beard, broad, green eyes, stained grey shirt, olive flight vest, split lip, bandage on cheek, bruised eye, upper body, from front, guilty half smile, holding out a glass of whiskey to viewer, BREAK small starship galley, one table, warm lamp light, stars through viewport, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "05 Split Lip"
+    },
+    {
+     "id": "I07",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, oversized cream knit sweater, sleep shorts, mismatched socks, sitting on upturned crate, full body, from side, warm crooked smile, holding out one earbud on open palm toward viewer, ripe red tomato in other hand, BREAK starship cargo bay, hydroponics shelves, tomato vines, basil, pink grow lights, night, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "07 Night Watch"
+    },
+    {
+     "id": "I08",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white cryo bodysuit, frost on skin, frost on hair, lying in open cryopod, upper body, from above, faint smile, tears, reaching one trembling hand toward viewer, BREAK open cryopod, white mist, cold blue light, blinking amber beacon, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "08 collage: heroine (lead)"
+    },
+    {
+     "id": "I09",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, oversized grey hoodie, bare legs, sitting on bed edge, cowboy shot, from above, teary happy smile, blush, reaching one hand toward viewer, BREAK small starship cabin, blinking amber beacon on shelf, warm lamp, night, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "09 Six Years Late (not naked)"
+    }
+   ]
+  },
+  {
+   "set": "intro_collage_panels",
+   "size": "832x1216",
+   "seeds": 2,
+   "items": [
+    {
+     "id": "I01_DEX",
+     "look": "D2",
+     "p": "1boy, solo, adult man, mature male, (adult:1.2), defined jaw, broad shoulders, (dark skin:1.2), short dreadlocks, full beard, broad, green eyes, olive flight vest over grey shirt, cargo pants, upper body, from below, jaw clenched, wet eyes, one hand gripping pod hatch frame, BREAK escape pod interior, red alarm light, warm amber panel glow, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "01 collage: pilot"
+    },
+    {
+     "id": "I01_JUNO",
+     "look": "L02",
+     "p": "1girl, solo, adult woman, mature female, (dark skin:1.2), dark-skinned female, short black curly hair, undercut, amber eyes, athletic, muscular female, medium breasts, work overalls tied at waist, black tank top, burnt work gloves, upper body, from side, angry tears, wiping eyes with back of glove, BREAK escape pod interior, red alarm light, warm amber panel glow, sparks, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "01 collage: engineer"
+    },
+    {
+     "id": "I02_MAGS",
+     "look": "M3",
+     "p": "1girl, solo, adult woman, mature female, long red hair, black eyepatch, fair skin, crow's feet, curvy, large breasts, (smile lines:1.1), battered brown leather jacket, black tank top, cargo pants, cowboy shot, from below, sly grin, holding out hand to viewer, datapad tucked under arm, BREAK junkyard moon, piles of ship wrecks, two suns setting, orange sky, red dust storm on horizon, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "02 collage: boss (lead)"
+    },
+    {
+     "id": "I02_JUNO",
+     "look": "L02",
+     "p": "1girl, solo, adult woman, mature female, (dark skin:1.2), dark-skinned female, short black curly hair, undercut, amber eyes, athletic, muscular female, medium breasts, work overalls tied at waist, grey tank top, grease on face, dust in hair, upper body, from above, overjoyed grin, hugging a rusty engine part, BREAK junkyard moon, wrecked freighter hull, two suns setting, orange sky, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "02 collage: engineer"
+    },
+    {
+     "id": "I02_DEX",
+     "look": "D2",
+     "p": "1boy, solo, adult man, mature male, (adult:1.2), defined jaw, broad shoulders, (dark skin:1.2), short dreadlocks, full beard, broad, green eyes, olive flight vest over grey shirt, cargo pants, cowboy shot, from front, skeptical raised eyebrow, arms crossed, BREAK junkyard moon, wrecked freighter with tree growing through cockpit, two suns setting, orange sky, dust, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "02 collage: pilot"
+    },
+    {
+     "id": "I03_DEX",
+     "look": "D2",
+     "p": "1boy, solo, adult man, mature male, (adult:1.2), defined jaw, broad shoulders, (dark skin:1.2), short dreadlocks, full beard, broad, green eyes, grey shirt, olive flight vest, upper body, from front, red-rimmed eyes, angry and heartbroken, sitting in pilot seat turned toward viewer, one hand hovering over yoke, BREAK dark starship cockpit, stars through canopy, warm amber dashboard glow, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "03 collage: pilot (no look-back)"
+    },
+    {
+     "id": "I03_JUNO",
+     "look": "L02",
+     "p": "1girl, solo, adult woman, mature female, (dark skin:1.2), dark-skinned female, short black curly hair, undercut, amber eyes, athletic, muscular female, medium breasts, oversized grey sleep shirt, work pants, messy hair, upper body, from below, furious, pointing at viewer, BREAK starship cockpit hatch, warm amber dashboard glow, night, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "03 collage: engineer"
+    },
+    {
+     "id": "I03_MAGS",
+     "look": "M3",
+     "p": "1girl, solo, adult woman, mature female, long red hair, black eyepatch, fair skin, crow's feet, curvy, large breasts, (smile lines:1.1), brown leather jacket over white tank top, sleep pants, cowboy shot, from side, narrowed eye, arms crossed, leaning in hatchway, BREAK starship corridor, warm amber light, night, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "03 collage: boss"
+    },
+    {
+     "id": "I06_MAGS",
+     "look": "M3",
+     "p": "1girl, solo, adult woman, mature female, long red hair, black eyepatch, fair skin, crow's feet, curvy, large breasts, (smile lines:1.1), brown leather jacket, black tank top, cargo pants, cowboy shot, from below, smirk, sawn-off shotgun on shoulder, holding out a pistol grip first toward viewer, BREAK space station dock, cargo crates, warm orange flickering signs, haze, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "06 collage: boss (lead)"
+    },
+    {
+     "id": "I06_JUNO",
+     "look": "L02",
+     "p": "1girl, solo, adult woman, mature female, (dark skin:1.2), dark-skinned female, short black curly hair, undercut, amber eyes, athletic, muscular female, medium breasts, work overalls tied at waist, black tank top, grease on arms, upper body, from front, smug grin, wiping hands on rag, BREAK space station hangar, big ugly gunship, warm orange work lights, steam, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "06 collage: engineer"
+    },
+    {
+     "id": "I06_DEX",
+     "look": "D2",
+     "p": "1boy, solo, adult man, mature male, (adult:1.2), defined jaw, broad shoulders, (dark skin:1.2), short dreadlocks, full beard, broad, green eyes, olive flight vest over grey shirt, cargo pants, cowboy shot, low angle, scowl, fists clenched, standing ready, BREAK space station dock, cargo crates, warm orange flickering signs, haze, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "06 collage: pilot"
+    },
+    {
+     "id": "I08_DEX",
+     "look": "D2_OLD",
+     "p": "1boy, solo, adult man, mature male, (adult:1.2), defined jaw, broad shoulders, (dark skin:1.2), short dreadlocks, full beard, broad, green eyes, grey streaks in beard, white and orange spacesuit, helmet off, cowboy shot, from below, crying and laughing, gripping cryopod handle, BREAK starship airlock, frost, warm amber light, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "08 collage: pilot older"
+    },
+    {
+     "id": "I08_JUNO",
+     "look": "L02_OLD",
+     "p": "1girl, solo, adult woman, mature female, (dark skin:1.2), dark-skinned female, short black curly hair, undercut, amber eyes, athletic, muscular female, medium breasts, scar across eyebrow, white and orange spacesuit, helmet off, upper body, from above, kneeling, tears, hand on frosted glass, BREAK starship airlock, frost, cold blue light, warm amber light, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "08 collage: engineer older"
+    },
+    {
+     "id": "I08_MAGS",
+     "look": "M3_OLD",
+     "p": "1girl, solo, adult woman, mature female, long red hair, black eyepatch, fair skin, crow's feet, curvy, large breasts, (smile lines:1.1), grey streaks in hair, white and orange spacesuit, helmet off, upper body, from side, stunned, hand over mouth, BREAK starship airlock, frost, warm amber light, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "08 collage: boss older"
+    }
+   ]
+  },
+  {
+   "set": "gallery",
+   "size": "832x1216",
+   "seeds": 1,
+   "items": [
+    {
+     "id": "G01",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black sports bra, black panties, stretching arms up, cowboy shot, from side, sleepy smile, BREAK small starship cabin, round viewport, sunrise over planet, warm morning light, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "underwear"
+    },
+    {
+     "id": "G02",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, white bikini, standing in shallow water, laughing, hands splashing water, full body, from below, BREAK tropical alien beach, pink sand, two moons in day sky, bright sunny afternoon, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "beach"
+    },
+    {
+     "id": "G03",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, red bikini, lying on stomach on beach towel, propped on elbows, feet up, crossed ankles, smile, from above, BREAK alien ocean beach, sunset, orange sky, palm trees, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "beach"
+    },
+    {
+     "id": "G04",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black lace bra, black lace panties, open bomber jacket, leaning on doorframe, one arm raised on doorframe, seductive smile, cowboy shot, BREAK starship corridor, dim warm light, night, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "underwear"
+    },
+    {
+     "id": "G05",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, oversized white shirt, white panties, sitting on galley counter, holding mug with both hands, sleepy smile, from front, BREAK small starship galley, warm lamp, stars through viewport, morning, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "underwear"
+    },
+    {
+     "id": "G06",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, blue one-piece swimsuit, sitting on wooden dock, legs in lake, sunglasses on head, smile, hands on dock edge, from side, BREAK farm lake, wheat fields, sunny summer day, dappled shadow, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "beach"
+    },
+    {
+     "id": "G07",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, white lace bra, white boyshorts, sitting on cargo crates, painting toenails, playful grin, from above, BREAK starship cargo bay, warm lamp, night, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "underwear"
+    },
+    {
+     "id": "G08",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, yellow bikini top, denim shorts, holding hose, washing ship hull, water spray, laughing, full body, low angle, BREAK sunny spaceport landing pad, blue sky, puddles, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "beachwear"
+    },
+    {
+     "id": "G09",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black tank top, cargo pants, tool belt, grease on cheek, wiping cheek with wrist, wrench in other hand, playful grin, dutch angle, BREAK starship engine room, pipes, orange reactor glow, steam, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "engine"
+    },
+    {
+     "id": "G10",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, white and orange spacesuit, helmet visor up, floating outside ship hull, one hand on hull, welding tool, determined smile, from above, BREAK planet below, sunrise over planet rim, strong rim light, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "EVA"
+    },
+    {
+     "id": "G11",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, oversized cream knit sweater, wrapped in blanket, curled up in pilot seat, sleepy smile, half-closed eyes, from side, BREAK dark starship cockpit, stars, warm amber dashboard glow, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "cockpit nap"
+    },
+    {
+     "id": "G12",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, brown leather bomber jacket, crop top, jeans, leaning on bar counter, holding glass of glowing drink, smug smirk, from low angle, BREAK space station dive bar, bottles, warm amber and magenta lights, bokeh, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "bar"
+    },
+    {
+     "id": "G13",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, white sundress, straw hat, holding basket of tomatoes, standing in wheat field, wind, happy smile, full body, from below, BREAK farm world, old farmhouse, bright sunny afternoon, dappled shadow, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "farm"
+    },
+    {
+     "id": "G14",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, yellow raincoat, catching rain with palm, smiling up at sky, upper body, from above, BREAK spaceport street, rain, overcast, wet reflections, warm shop lights, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "rain"
+    },
+    {
+     "id": "G15",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black tank top, cargo pants, aiming pistol with both hands, focused, one eye open, upper body, from side, BREAK starship cargo bay shooting range, targets, warm hangar lights, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "shooting"
+    },
+    {
+     "id": "G16",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, cozy flannel pajamas, sitting at galley table, holding playing cards to chest, cheeky grin, from front, BREAK small starship galley, warm lamp, mugs, night, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "cards"
+    },
+    {
+     "id": "G17",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, white linen shirt, scarf, goggles on head, holding a fruit, sunlit desert market, cloth awnings, dappled shadow, smile, cowboy shot, BREAK desert planet bazaar, bright sun, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "market"
+    },
+    {
+     "id": "G18",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, puffy winter coat, scarf, breath mist, holding paper star chart, snow, looking up, soft smile, from below, BREAK frozen moon, starry night sky, aurora, warm lantern light, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "snow"
+    },
+    {
+     "id": "G19",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, white tank top, shorts, sitting on floor with back against big window, hugging knees, soft smile, from side, BREAK starship observation deck, huge gas giant behind, warm lamp, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "observation deck"
+    },
+    {
+     "id": "G20",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, flowy blue dress, holding paper lantern, festival crowd, gentle smile, upper body, from front, BREAK space station lantern festival, many paper lanterns, warm lantern light, night, (looking at viewer:1.2), (open eyes:1.2), eye contact",
+     "note": "festival"
+    }
+   ]
+  }
+ ],
+ "total_takes": 80
+}
