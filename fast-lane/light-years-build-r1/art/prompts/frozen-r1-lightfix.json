@@ -1,0 +1,117 @@
+{
+ "bot": "light-years (Fast Lane)",
+ "round": "frozen-r1-v2-lightfix",
+ "sets": [
+  {
+   "set": "thumb",
+   "size": "1024x1024",
+   "seeds": 3,
+   "items": [
+    {
+     "id": "FT01",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white skintight cryo bodysuit, sensor straps, harness straps across chest, close-up, from front, faint smile, ice crystals in the air, frost on hair, palm on frosted glass, BREAK cryopod interior, frosted glass, ice crystals, amber warning lamp in background, (looking at viewer:1.2), (open eyes:1.2), eye contact, soft even lighting",
+     "note": "frozen: palm on frosted glass"
+    },
+    {
+     "id": "FT02",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin pale blue skintight cryo bodysuit, sensor pads, thigh straps, close-up, from above, lying in cryopod, eyes just opening, soft smile, ice crystals in the air, BREAK white mist, amber warning lamp in background, dark, (looking at viewer:1.2), (open eyes:1.2), eye contact, soft even lighting",
+     "note": "frozen: waking, from above"
+    },
+    {
+     "id": "FT03",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white skintight cryo bodysuit, sensor straps, harness straps across chest, upper body, from side, sitting up in open cryopod, steam rising, shy smile, BREAK cryopod bay, mist, amber lamps in background, (looking at viewer:1.2), (open eyes:1.2), eye contact, soft even lighting",
+     "note": "frozen: sitting up, steam"
+    },
+    {
+     "id": "FT04",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white cryo bodysuit, thermal blanket around shoulders, upper body, from front, shivering smile, holding blanket closed, melting ice on the pod, BREAK starship airlock, frost on walls, warm light, (looking at viewer:1.2), (open eyes:1.2), eye contact, soft even lighting",
+     "note": "frozen: blanket, shivering"
+    },
+    {
+     "id": "FT05",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white skintight cryo bodysuit, sensor straps, harness straps across chest, close-up, from below, frozen behind cracked frosted glass, half face visible through cleared patch, calm smile, BREAK cryopod lid, handwritten scratches on metal, blinking amber beacon, (looking at viewer:1.2), (open eyes:1.2), eye contact, soft even lighting",
+     "note": "frozen: through cleared frost"
+    },
+    {
+     "id": "FT06",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin pale blue skintight cryo bodysuit, sensor pads, thigh straps, upper body, dutch angle, crawling out of cryopod, ice cracking off the pod, determined smile, BREAK wreck interior, cables, amber emergency lamp in background, mist, (looking at viewer:1.2), (open eyes:1.2), eye contact, soft even lighting",
+     "note": "frozen: crawling out"
+    },
+    {
+     "id": "FT07",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white skintight cryo bodysuit, sensor straps, harness straps across chest, close-up, from front, tears on cheeks, smile, hand pressed to glass, BREAK frosted glass, ice patterns, soft light, (looking at viewer:1.2), (open eyes:1.2), eye contact, soft even lighting",
+     "note": "frozen: freezing tears"
+    },
+    {
+     "id": "FT08",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white cryo bodysuit, thermal blanket around shoulders, upper body, from side, sitting on airlock floor, knees up, blanket, sleepy smile, BREAK airlock, melting frost puddles, amber lamps in background, (looking at viewer:1.2), (open eyes:1.2), eye contact, soft even lighting",
+     "note": "frozen: sitting on floor, blanket"
+    }
+   ]
+  },
+  {
+   "set": "card",
+   "size": "832x1216",
+   "seeds": 3,
+   "items": [
+    {
+     "id": "FK01",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white skintight cryo bodysuit, sensor straps, harness straps across chest, full body, from front, standing in open cryopod, frosted glass around her, steam, calm smile, arms at sides, BREAK cryopod bay, mist, amber warning lamp in background, (looking at viewer:1.2), (open eyes:1.2), eye contact, soft even lighting",
+     "note": "frozen: standing in pod"
+    },
+    {
+     "id": "FK02",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin pale blue skintight cryo bodysuit, sensor pads, thigh straps, full body, from above, lying in open cryopod, hair spread, frost, soft smile, BREAK cables, ice crystals, amber lamps in background, (looking at viewer:1.2), (open eyes:1.2), eye contact, soft even lighting",
+     "note": "frozen: lying in pod, from above"
+    },
+    {
+     "id": "FK03",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white skintight cryo bodysuit, sensor straps, harness straps across chest, cowboy shot, from below, stepping out of cryopod, one hand on rim, ice cracking off the pod, steam, smile, BREAK starship airlock, frost on walls, warm light, (looking at viewer:1.2), (open eyes:1.2), eye contact, soft even lighting",
+     "note": "frozen: stepping out"
+    },
+    {
+     "id": "FK04",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white cryo bodysuit, thermal blanket around shoulders, cowboy shot, from front, wrapped in thermal blanket, bare shoulders, teary smile, BREAK starship airlock, frost, amber lamps in background, (looking at viewer:1.2), (open eyes:1.2), eye contact, soft even lighting",
+     "note": "frozen: blanket, teary"
+    },
+    {
+     "id": "FK05",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin pale blue skintight cryo bodysuit, sensor pads, thigh straps, full body, dutch angle, kneeling beside cryopod, catching breath, determined smile, BREAK wreck interior, sparks, cables, warm emergency light, (looking at viewer:1.2), (open eyes:1.2), eye contact, soft even lighting",
+     "note": "frozen: kneeling, wreck"
+    },
+    {
+     "id": "FK06",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white skintight cryo bodysuit, sensor straps, harness straps across chest, cowboy shot, from side, leaning against frosted cryopod, arching back, stretching, sleepy smile, BREAK cryopod bay, mist, amber lamps in background, (looking at viewer:1.2), (open eyes:1.2), eye contact, soft even lighting",
+     "note": "frozen: stretching after sleep"
+    },
+    {
+     "id": "FK07",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white skintight cryo bodysuit, sensor straps, harness straps across chest, full body, floating in zero gravity inside wreck, frost particles floating, hair floating, peaceful smile, BREAK broken starship interior, stars through hull breach, amber beacon in background, (looking at viewer:1.2), (open eyes:1.2), eye contact, soft even lighting",
+     "note": "frozen: zero-g in the wreck"
+    },
+    {
+     "id": "FK08",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin pale blue skintight cryo bodysuit, sensor pads, thigh straps, cowboy shot, from above, sitting on edge of cryopod, legs dangling, melting ice on the pod, playful smile, BREAK cryopod bay, puddles, warm light, (looking at viewer:1.2), (open eyes:1.2), eye contact, soft even lighting",
+     "note": "frozen: sitting on pod edge"
+    }
+   ]
+  }
+ ],
+ "total_takes": 48
+}
