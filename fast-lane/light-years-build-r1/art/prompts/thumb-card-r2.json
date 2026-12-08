@@ -1,0 +1,309 @@
+{
+ "bot": "light-years (Fast Lane)",
+ "round": "thumb-card-r2",
+ "sets": [
+  {
+   "set": "thumb",
+   "size": "1024x1024",
+   "seeds": 2,
+   "items": [
+    {
+     "id": "TA01",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black skintight bodysuit, harness straps across chest, buckles, thigh straps, cleavage cutout, upper body, from below, confident smirk, hand on hip, BREAK starship airlock, huge planet behind, sunrise over planet rim, strong rim light, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "strap bodysuit, airlock sunrise"
+    },
+    {
+     "id": "TA02",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, white and orange skintight pilot bodysuit, black straps, belts across hips, zipper pulled down to sternum, cleavage, close-up, dutch angle, playful grin, finger on helmet visor latch, helmet under arm, BREAK hangar, ship nose, warm work lights, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "white pilot suit, hangar"
+    },
+    {
+     "id": "TA03",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, grey skintight spacesuit undersuit, tactical harness, chest straps, utility belt, thigh holster, unzipped collar, upper body, from above, soft smile, leaning on cockpit dashboard, BREAK dark starship cockpit, stars through canopy, warm amber dashboard glow, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "undersuit, cockpit"
+    },
+    {
+     "id": "TA04",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, dark red skintight flight bodysuit, crisscross straps, shoulder harness, fingerless gloves, upper body, low angle, determined gentle smile, pistol held up near shoulder, BREAK starship corridor, sparks, warm orange emergency light, smoke, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "red bodysuit, pistol"
+    },
+    {
+     "id": "TA05",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white cryo bodysuit, sensor straps, frost on skin, close-up, from above, faint smile, tears, frost on eyelashes, lying in open cryopod, BREAK white mist, warm amber warning light, dark, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "cryopod, close"
+    },
+    {
+     "id": "TA06",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, open flight jacket with patches, black strappy bodysuit underneath, cleavage, upper body, from side, wink, collar of jacket pulled open, BREAK space station dive bar, bottles, warm amber lights, bokeh, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "jacket over bodysuit, bar"
+    },
+    {
+     "id": "TA07",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black skintight bodysuit, harness straps across chest, buckles, thigh straps, cleavage cutout, close-up, from front, biting lip, blush, chin resting on hand, BREAK round viewport, stars, warm lamp light, night, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "close-up, biting lip"
+    },
+    {
+     "id": "TA08",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, white and orange skintight pilot bodysuit, black straps, belts across hips, zipper pulled down to sternum, cleavage, upper body, floating in zero gravity, hair floating, laughing, arms spread, BREAK observation deck, big window, blue planet glow, floating objects, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "zero-g laugh"
+    },
+    {
+     "id": "TA09",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black strappy crop top, harness straps, skintight cargo leggings, thigh straps, upper body, from below, smirk, wrench over shoulder, grease on cheek, BREAK engine room, pipes, orange reactor glow, steam, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "strappy top, engine room"
+    },
+    {
+     "id": "TA10",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, grey skintight spacesuit undersuit, tactical harness, chest straps, utility belt, thigh holster, unzipped collar, close-up, from front, gentle smile, headset around neck, BREAK cockpit window, wormhole swirl far behind, warm amber dashboard light on face, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "headset, wormhole far"
+    },
+    {
+     "id": "TA11",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, dark red skintight flight bodysuit, crisscross straps, shoulder harness, fingerless gloves, upper body, dutch angle, smug grin, sitting on cargo crate, leaning forward, BREAK cargo bay, hanging chains, warm hangar lights, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "red suit, leaning in"
+    },
+    {
+     "id": "TA12",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black skintight bodysuit, harness straps across chest, buckles, thigh straps, cleavage cutout, upper body, from side, looking over shoulder at viewer, soft smile, hand on window, BREAK airlock window, ringed planet, starlight, warm rim light, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "over shoulder, ringed planet"
+    },
+    {
+     "id": "TA13",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, white and orange skintight pilot bodysuit, black straps, belts across hips, zipper pulled down to sternum, cleavage, close-up, from below, sad brave smile, teary eyes, hand on hatch button, BREAK escape pod bay, red alarm light, warm light on face, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "pod bay, brave smile"
+    },
+    {
+     "id": "TA14",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white cryo bodysuit, sensor straps, frost on skin, upper body, from front, shy smile, steam, hugging own arms, BREAK cryopod bay, warm amber light, mist, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "after the thaw, shy"
+    },
+    {
+     "id": "TA15",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, open flight jacket with patches, black strappy bodysuit underneath, cleavage, upper body, retro 90s anime style, cel shading, confident grin, two fingers salute, BREAK spaceport, ships taking off, sunset sky, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "90s anime style"
+    },
+    {
+     "id": "TA16",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, grey skintight spacesuit undersuit, tactical harness, chest straps, utility belt, thigh holster, unzipped collar, upper body, retro 90s anime style, cel shading, soft smile, holding glowing earbud, BREAK cockpit, stars, amber glow, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "90s anime, earbud"
+    },
+    {
+     "id": "TA17",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black skintight bodysuit, harness straps across chest, buckles, thigh straps, cleavage cutout, cowboy shot, from below, hands on hips, confident grin, cape of torn flight suit tied at waist, BREAK hull of starship, outside, stars, planet below, sunrise rim light, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "on the hull"
+    },
+    {
+     "id": "TA18",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black strappy crop top, harness straps, skintight cargo leggings, thigh straps, upper body, from above, lying on back on cockpit floor, hair spread, lazy smile, BREAK stars through canopy above, warm amber glow, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "lying in cockpit, from above"
+    },
+    {
+     "id": "TA19",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, dark red skintight flight bodysuit, crisscross straps, shoulder harness, fingerless gloves, close-up, from front, determined, smudge on cheek, wind in hair, BREAK desert planet, two suns, dust, bright sun, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "two suns, close"
+    },
+    {
+     "id": "TA20",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, white and orange skintight pilot bodysuit, black straps, belts across hips, zipper pulled down to sternum, cleavage, upper body, from side, sleepy smile, half-closed eyes, sitting in pilot seat, knees up, BREAK dark cockpit, stars, warm amber glow, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "night watch, pilot seat"
+    },
+    {
+     "id": "TA21",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black skintight bodysuit, harness straps across chest, buckles, thigh straps, cleavage cutout, upper body, dutch angle, smirk, aiming pistol past viewer, BREAK space station dock, cargo crates, warm orange signs, haze, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "aiming, dock"
+    },
+    {
+     "id": "TA22",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, open flight jacket with patches, black strappy bodysuit underneath, cleavage, close-up, from front, warm crooked smile, tomato in hand near cheek, BREAK hydroponics shelves, tomato vines, warm white grow light, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "tomato, warm light"
+    },
+    {
+     "id": "TA23",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, grey skintight spacesuit undersuit, tactical harness, chest straps, utility belt, thigh holster, unzipped collar, upper body, floating outside ship hull, tether line, soft smile, visor up, BREAK planet below, sunrise rim light, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "EVA tether"
+    },
+    {
+     "id": "TA24",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, white and orange skintight pilot bodysuit, black straps, belts across hips, zipper pulled down to sternum, cleavage, upper body, from below, laughing, wind, holding helmet, BREAK alien beach, pink sand, two moons in day sky, sunny, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "beach, helmet"
+    }
+   ]
+  },
+  {
+   "set": "card",
+   "size": "832x1216",
+   "seeds": 2,
+   "items": [
+    {
+     "id": "KA01",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black skintight bodysuit, harness straps across chest, buckles, thigh straps, cleavage cutout, full body, from below, standing with weight on one hip, confident smirk, one hand on hip, BREAK starship airlock, huge planet behind, sunrise over planet rim, strong rim light, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "strap bodysuit, airlock"
+    },
+    {
+     "id": "KA02",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black skintight bodysuit, harness straps across chest, buckles, thigh straps, cleavage cutout, cowboy shot, from side, arching back, stretching arms up, soft smile, BREAK small starship cabin, round viewport, stars, warm lamp, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "stretching, side"
+    },
+    {
+     "id": "KA03",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, white and orange skintight pilot bodysuit, black straps, belts across hips, zipper pulled down to sternum, cleavage, full body, low angle, walking toward viewer, helmet under arm, confident smile, BREAK hangar, ship behind, warm work lights, haze, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "walking, pilot suit"
+    },
+    {
+     "id": "KA04",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, white and orange skintight pilot bodysuit, black straps, belts across hips, zipper pulled down to sternum, cleavage, cowboy shot, from above, sitting on cockpit console, legs crossed, playful grin, BREAK cockpit, stars through canopy, amber glow, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "sitting on console"
+    },
+    {
+     "id": "KA05",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, grey skintight spacesuit undersuit, tactical harness, chest straps, utility belt, thigh holster, unzipped collar, cowboy shot, dutch angle, leaning back against bulkhead, one knee up, smirk, thumb hooked in harness strap, BREAK starship corridor, warm amber lights, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "leaning, harness"
+    },
+    {
+     "id": "KA06",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, grey skintight spacesuit undersuit, tactical harness, chest straps, utility belt, thigh holster, unzipped collar, full body, from below, kneeling on one knee, pistol resting on thigh, determined smile, BREAK wrecked ship interior, sparks, warm orange light, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "kneeling, pistol"
+    },
+    {
+     "id": "KA07",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, dark red skintight flight bodysuit, crisscross straps, shoulder harness, fingerless gloves, cowboy shot, from front, hand behind head, wink, hip out, BREAK engine room, orange reactor glow, steam, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "red suit, hip out"
+    },
+    {
+     "id": "KA08",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, dark red skintight flight bodysuit, crisscross straps, shoulder harness, fingerless gloves, full body, from above, lying on side on cargo crates, propped on elbow, sultry smile, BREAK cargo bay, warm hangar light, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "lying on crates"
+    },
+    {
+     "id": "KA09",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black strappy crop top, harness straps, skintight cargo leggings, thigh straps, cowboy shot, from below, unzipping jacket, smirk, sweat, BREAK engine room, pipes, steam, warm reactor glow, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "sweaty engine room"
+    },
+    {
+     "id": "KA10",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black strappy crop top, harness straps, skintight cargo leggings, thigh straps, full body, from side, sitting on wing of small ship, swinging legs, laughing, BREAK spaceport, sunny, blue sky, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "on the wing"
+    },
+    {
+     "id": "KA11",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, open flight jacket with patches, black strappy bodysuit underneath, cleavage, cowboy shot, low angle, jacket slipping off shoulders, blush, biting lip, BREAK cabin doorway, dim warm light, night, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "jacket slipping"
+    },
+    {
+     "id": "KA12",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, open flight jacket with patches, black strappy bodysuit underneath, cleavage, full body, from front, leaning on bar counter, glass of glowing drink, smug smirk, BREAK space station dive bar, warm amber lights, bokeh, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "bar"
+    },
+    {
+     "id": "KA13",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white cryo bodysuit, sensor straps, frost on skin, full body, from front, stepping out of open cryopod, steam, frost, shy smile, BREAK cryopod bay, warm amber warning light, mist, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "stepping out of pod"
+    },
+    {
+     "id": "KA14",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, thin white cryo bodysuit, sensor straps, frost on skin, cowboy shot, from above, sitting on edge of cryopod, wrapped in blanket on shoulders, teary smile, BREAK airlock, frost, warm amber light, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "blanket, after thaw"
+    },
+    {
+     "id": "KA15",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black skintight bodysuit, harness straps across chest, buckles, thigh straps, cleavage cutout, full body, floating in zero gravity, hair floating, arched back, playful smile, BREAK observation deck, big window, blue planet glow, floating objects, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "zero-g arched"
+    },
+    {
+     "id": "KA16",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, white and orange skintight pilot bodysuit, black straps, belts across hips, zipper pulled down to sternum, cleavage, cowboy shot, retro 90s anime style, cel shading, confident grin, hand on hip, BREAK cockpit, nebula through canopy, amber glow, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "90s anime pilot"
+    },
+    {
+     "id": "KA17",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black skintight bodysuit, harness straps across chest, buckles, thigh straps, cleavage cutout, full body, retro 90s anime style, cel shading, standing on hull, wind, smile, BREAK planet below, starfield, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "90s anime on hull"
+    },
+    {
+     "id": "KA18",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, grey skintight spacesuit undersuit, tactical harness, chest straps, utility belt, thigh holster, unzipped collar, cowboy shot, from side, looking over shoulder at viewer, soft smile, hand on window, ass, BREAK airlock window, ringed planet, warm rim light, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "over shoulder, ringed planet"
+    },
+    {
+     "id": "KA19",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, dark red skintight flight bodysuit, crisscross straps, shoulder harness, fingerless gloves, full body, dutch angle, mid-stride running, pistol in hand, determined, BREAK starship corridor, red alarm light, warm light on face, sparks, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "running corridor"
+    },
+    {
+     "id": "KA20",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black strappy crop top, harness straps, skintight cargo leggings, thigh straps, cowboy shot, from above, sitting on bunk, hugging knees, lazy smile, BREAK small starship cabin, paper star chart on wall, warm lamp, night, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "bunk, star chart"
+    },
+    {
+     "id": "KA21",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, grey skintight spacesuit undersuit, tactical harness, chest straps, utility belt, thigh holster, unzipped collar, full body, from below, standing in open cargo ramp, wind, smile, BREAK desert planet, two suns setting, orange sky, dust, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "cargo ramp, two suns"
+    },
+    {
+     "id": "KA22",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, white and orange skintight pilot bodysuit, black straps, belts across hips, zipper pulled down to sternum, cleavage, cowboy shot, from front, wet, rain, soft smile, hair wet, BREAK spaceport street, rain, overcast, warm shop lights, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "rain, pilot suit"
+    },
+    {
+     "id": "KA23",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, black skintight bodysuit, harness straps across chest, buckles, thigh straps, cleavage cutout, cowboy shot, from side, kneeling on bed, adjusting thigh strap, blush, BREAK small starship cabin, warm lamp, stars through viewport, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "adjusting strap"
+    },
+    {
+     "id": "KA24",
+     "look": "L05",
+     "p": "1girl, solo, adult woman, mature female, messy honey blonde bob, blue eyes, light tan skin, mole under eye, curvy, large breasts, thick thighs, open flight jacket with patches, black strappy bodysuit underneath, cleavage, full body, low angle, sitting in pilot seat, boots on console, smug grin, BREAK cockpit, stars, amber glow, (looking at viewer:1.2), (open eyes:1.2), eye contact, warm key light on face",
+     "note": "boots on console"
+    }
+   ]
+  }
+ ],
+ "total_takes": 96
+}
