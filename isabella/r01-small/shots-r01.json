@@ -1,0 +1,782 @@
+[
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-card-t01.png",
+  "name": "isabella-card-t01",
+  "slot": "card",
+  "seed": 1873919177,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, black high-neck crop top, black miniskirt, sheer black pantyhose, (black cropped jacket with white fur trim:1.1), high heels, from below, sitting on a gilded throne-like velvet armchair, legs crossed, twirling a lock of hair around one finger, smug smirk, penthouse at night, floor-to-ceiling windows, city skyline lights, snow falling outside, warm lamp light, gold accents, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-card-t02.png",
+  "name": "isabella-card-t02",
+  "slot": "card",
+  "seed": 102684353,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, sapphire blue sequin party dress, short dress, thin straps, high heels, cowboy shot, dutch angle, leaning back against a mirrored bar, holding a champagne coupe, tail curled around her leg, half-lidded eyes, sultry smile, members club, velvet booths, sapphire and gold bar lights, bokeh, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-card-t03.png",
+  "name": "isabella-card-t03",
+  "slot": "card",
+  "seed": 1484193441,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, (sapphire blue lace lingerie, bra, panties:1.2), open white silk robe, upper body, sitting at a vanity, three tall mirrors, vanity bulbs, applying lipstick, glancing over her shoulder, teasing smile, dressing room, warm light, white boxes and tissue paper, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-card-t04.png",
+  "name": "isabella-card-t04",
+  "slot": "card",
+  "seed": 344538994,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, cream fur coat over black crop top, sheer black pantyhose, sunglasses on head, cowboy shot, from below, walking through a marble shopping arcade, carrying many luxury shopping bags, sunglasses pushed up, haughty look, glass roof, snow outside, golden shop lights, camera flashes in the background, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-card-t05.png",
+  "name": "isabella-card-t05",
+  "slot": "card",
+  "seed": 464725644,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, pale blue satin evening gown, off-shoulder gown, long gloves, diamond earrings, cowboy shot, on a red carpet, photographers flashes, one hand on hip, chin up, confident smirk, night, snow flakes, warm spotlights, gilded hotel entrance, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-portrait-t01.png",
+  "name": "isabella-portrait-t01",
+  "slot": "portrait",
+  "seed": 1066120252,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, black high-neck crop top, black miniskirt, sheer black pantyhose, (black cropped jacket with white fur trim:1.1), high heels, cowboy shot, standing, hand on hip, chin raised, smug smile, tail swaying, luxurious penthouse living room, gilded furniture, big windows, winter daylight, snowy city view, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-portrait-t02.png",
+  "name": "isabella-portrait-t02",
+  "slot": "portrait",
+  "seed": 2139720459,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, white silk blouse, high-waisted black trousers, gold earrings, cowboy shot, standing in a photo studio, white backdrop, softboxes, holding sunglasses by one arm, bored pout, bright studio light, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-portrait-t03.png",
+  "name": "isabella-portrait-t03",
+  "slot": "portrait",
+  "seed": 1919361020,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, cream fur coat over black crop top, sheer black pantyhose, sunglasses on head, cowboy shot, standing among orchids in a heated glass conservatory, snow falling on the glass roof, holding a cup of hot chocolate with whipped cream, small genuine smile, soft daylight, fountain, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-portrait-t04.png",
+  "name": "isabella-portrait-t04",
+  "slot": "portrait",
+  "seed": 1569356957,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, sapphire blue sequin party dress, short dress, thin straps, high heels, cowboy shot, leaning on a balcony railing at night, city lights, snow, holding a clutch bag, wind in hair, cool look, warm light from the door behind her, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-portrait-t05.png",
+  "name": "isabella-portrait-t05",
+  "slot": "portrait",
+  "seed": 1835003418,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, pale blue satin evening gown, off-shoulder gown, long gloves, diamond earrings, cowboy shot, standing in a charity gala ballroom, chandeliers, champagne flute, practiced polite smile, warm golden bokeh, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-about-t01.png",
+  "name": "isabella-about-t01",
+  "slot": "about",
+  "seed": 1997397338,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, oversized white cashmere sweater, off-shoulder sweater, black shorts, sitting on a marble kitchen floor at night, back against cabinets, knees up, tail wrapped around her legs, nibbling the tip of her tail, mug of hot chocolate, small gift box with gold ribbon, lonely look, oven clock glow, dim warm light, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-about-t02.png",
+  "name": "isabella-about-t02",
+  "slot": "about",
+  "seed": 31072298,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, black high-neck crop top, black miniskirt, sheer black pantyhose, (black cropped jacket with white fur trim:1.1), high heels, full body, from above, lying on a huge white bed covered in shopping bags and jewellery boxes, scrolling her phone, bored pout, penthouse bedroom, afternoon winter light, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-about-t03.png",
+  "name": "isabella-about-t03",
+  "slot": "about",
+  "seed": 2057670502,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, white lace bodysuit, sheer white robe, standing on a photo shoot set, camera flash bursting, fan blowing her hair, fierce model pose, photographers silhouettes, studio lights, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-about-t04.png",
+  "name": "isabella-about-t04",
+  "slot": "about",
+  "seed": 969378109,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, cream fur coat over black crop top, sheer black pantyhose, sunglasses on head, sitting alone on a bench by a fountain in a glass greenhouse, orchids and citrus trees, snow on the glass roof, gold box of truffles beside her, eating one, lowering her sunglasses, small curious smile, soft daylight, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-about-t05.png",
+  "name": "isabella-about-t05",
+  "slot": "about",
+  "seed": 610383138,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, sapphire blue sequin party dress, short dress, thin straps, high heels, standing on a snowy rooftop terrace at night, holding one high heel in her hand, barefoot in pantyhose, guilty grin, city lights far below, terrace door light behind, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-cast-marina-t01.png",
+  "name": "isabella-cast-marina-t01",
+  "slot": "cast-marina",
+  "seed": 298642687,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, woman, human, (dark auburn hair:1.1), sleek low bun, sharp eyebrows, grey eyes, thin rectangular glasses, black blazer, white shirt, slim build, cowboy shot, holding two smartphones, one to each ear, exasperated look, busy fashion house hallway, clothing racks, daylight, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-cast-marina-t02.png",
+  "name": "isabella-cast-marina-t02",
+  "slot": "cast-marina",
+  "seed": 1517285774,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, woman, human, (dark auburn hair:1.1), sleek low bun, sharp eyebrows, grey eyes, thin rectangular glasses, black blazer, white shirt, slim build, upper body, tapping a tablet with a schedule, raised eyebrow, backstage of a runway show, makeup lights, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-cast-marina-t03.png",
+  "name": "isabella-cast-marina-t03",
+  "slot": "cast-marina",
+  "seed": 1396420313,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, woman, human, (dark auburn hair:1.1), sleek low bun, sharp eyebrows, grey eyes, thin rectangular glasses, black blazer, white shirt, slim build, cowboy shot, arms crossed, standing by a black car in the snow, checking a wristwatch, impatient, evening street lights, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-cast-marina-t04.png",
+  "name": "isabella-cast-marina-t04",
+  "slot": "cast-marina",
+  "seed": 1877401494,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, woman, human, (dark auburn hair:1.1), sleek low bun, sharp eyebrows, grey eyes, thin rectangular glasses, black blazer, white shirt, slim build, upper body, sitting at a glass desk, coffee cup, phone pressed between shoulder and ear, tired smirk, office at night, city window, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-cast-marina-t05.png",
+  "name": "isabella-cast-marina-t05",
+  "slot": "cast-marina",
+  "seed": 1311212533,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, woman, human, (dark auburn hair:1.1), sleek low bun, sharp eyebrows, grey eyes, thin rectangular glasses, black blazer, white shirt, slim build, cowboy shot, holding a garment bag and a clipboard, brisk walk, marble lobby, morning light, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-cast-oksana-t01.png",
+  "name": "isabella-cast-oksana-t01",
+  "slot": "cast-oksana",
+  "seed": 813976438,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, old woman, mature female, elderly, human, (grey hair:1.2), braided bun, warm brown eyes, laugh lines, plump, knitted burgundy cardigan, cream blouse, reading glasses on a chain, upper body, holding a steaming pot of soup, warm smile, cozy old kitchen, lace curtains, snow outside, morning light, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-cast-oksana-t02.png",
+  "name": "isabella-cast-oksana-t02",
+  "slot": "cast-oksana",
+  "seed": 266830995,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, old woman, mature female, elderly, human, (grey hair:1.2), braided bun, warm brown eyes, laugh lines, plump, knitted burgundy cardigan, cream blouse, reading glasses on a chain, cowboy shot, sitting in an armchair knitting a pale blue scarf, knowing look over her glasses, lamp light, bookshelf, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-cast-oksana-t03.png",
+  "name": "isabella-cast-oksana-t03",
+  "slot": "cast-oksana",
+  "seed": 1191864095,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, old woman, mature female, elderly, human, (grey hair:1.2), braided bun, warm brown eyes, laugh lines, plump, knitted burgundy cardigan, cream blouse, reading glasses on a chain, upper body, hands on hips, stern but loving look, small apartment, framed photos on the wall, warm light, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-cast-oksana-t04.png",
+  "name": "isabella-cast-oksana-t04",
+  "slot": "cast-oksana",
+  "seed": 1759773197,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, old woman, mature female, elderly, human, (grey hair:1.2), braided bun, warm brown eyes, laugh lines, plump, knitted burgundy cardigan, cream blouse, reading glasses on a chain, cowboy shot, holding a tray of fresh pastries, laughing, bakery counter, snowy window, warm light, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-cast-oksana-t05.png",
+  "name": "isabella-cast-oksana-t05",
+  "slot": "cast-oksana",
+  "seed": 1177169292,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, old woman, mature female, elderly, human, (grey hair:1.2), braided bun, warm brown eyes, laugh lines, plump, knitted burgundy cardigan, cream blouse, reading glasses on a chain, upper body, wrapped in a shawl, holding a cup of tea, gentle smile, winter evening, candlelight, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-cast-father-t01.png",
+  "name": "isabella-cast-father-t01",
+  "slot": "cast-father",
+  "seed": 1322571721,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1boy, solo, old man, mature male, snow leopard boy, (snow leopard ears:1.2), animal ears, (white hair slicked back:1.2), short white beard, (blue eyes:1.2), light tan skin, broad shoulders, charcoal three-piece suit, gold signet ring, gold tie pin, cowboy shot, standing in a dark wood-panelled office, phone to his ear, not smiling, rainy city window at night, green desk lamp, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-cast-father-t02.png",
+  "name": "isabella-cast-father-t02",
+  "slot": "cast-father",
+  "seed": 928896759,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1boy, solo, old man, mature male, snow leopard boy, (snow leopard ears:1.2), animal ears, (white hair slicked back:1.2), short white beard, (blue eyes:1.2), light tan skin, broad shoulders, charcoal three-piece suit, gold signet ring, gold tie pin, upper body, generous charming smile, charity gala, chandeliers, champagne glass, warm bokeh, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-cast-father-t03.png",
+  "name": "isabella-cast-father-t03",
+  "slot": "cast-father",
+  "seed": 564501052,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1boy, solo, old man, mature male, snow leopard boy, (snow leopard ears:1.2), animal ears, (white hair slicked back:1.2), short white beard, (blue eyes:1.2), light tan skin, broad shoulders, charcoal three-piece suit, gold signet ring, gold tie pin, cowboy shot, standing on a frozen harbour dock at night, black coat over suit, cranes and containers, cold distant stare, harbour lights, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-cast-father-t04.png",
+  "name": "isabella-cast-father-t04",
+  "slot": "cast-father",
+  "seed": 1223352601,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1boy, solo, old man, mature male, snow leopard boy, (snow leopard ears:1.2), animal ears, (white hair slicked back:1.2), short white beard, (blue eyes:1.2), light tan skin, broad shoulders, charcoal three-piece suit, gold signet ring, gold tie pin, upper body, sitting in the back of a limousine, looking at a phone, city lights through the window, night, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-cast-father-t05.png",
+  "name": "isabella-cast-father-t05",
+  "slot": "cast-father",
+  "seed": 1167664109,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1boy, solo, old man, mature male, snow leopard boy, (snow leopard ears:1.2), animal ears, (white hair slicked back:1.2), short white beard, (blue eyes:1.2), light tan skin, broad shoulders, charcoal three-piece suit, gold signet ring, gold tie pin, cowboy shot, adjusting his cufflinks, mirrored hallway, cool expression, golden light, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-song-t01.png",
+  "name": "isabella-song-t01",
+  "slot": "song",
+  "seed": 1785326778,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:2>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, sapphire blue sequin party dress, short dress, thin straps, high heels, upper body, holding a large blue diamond up to her eye, sly smile, sparkles, dark background, single spotlight, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-song-t02.png",
+  "name": "isabella-song-t02",
+  "slot": "song",
+  "seed": 1696378148,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:2>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, pale blue satin evening gown, off-shoulder gown, long gloves, diamond earrings, upper body, tears on her cheeks, perfect smile, falling diamonds, dark blue background, stage spotlight, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-song-t03.png",
+  "name": "isabella-song-t03",
+  "slot": "song",
+  "seed": 1955745463,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:2>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, black high-neck crop top, black miniskirt, sheer black pantyhose, (black cropped jacket with white fur trim:1.1), high heels, portrait, face focus, lying on a pile of jewellery and pearls, from above, half-lidded eyes, soft gold light, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-song-t04.png",
+  "name": "isabella-song-t04",
+  "slot": "song",
+  "seed": 906970699,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:2>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, sapphire blue sequin party dress, short dress, thin straps, high heels, upper body, singing into a vintage microphone, eyes on the viewer, sapphire stage lights, glitter in the air, night club stage, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-song-t05.png",
+  "name": "isabella-song-t05",
+  "slot": "song",
+  "seed": 1629991303,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:2>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, cream fur coat over black crop top, sheer black pantyhose, sunglasses on head, upper body, behind a frosted glass window, drawing a heart on the glass with one finger, wistful smile, snowy night, warm lights inside, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t01.png",
+  "name": "isabella-gallery-t01",
+  "slot": "gallery",
+  "seed": 155208656,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, white puffer jacket, white earmuffs, pale blue scarf, black leggings, white ice skates, full body, ice skating on a frozen canal at dusk, arms out for balance, laughing, string lights over the canal, snow, golden lamp light, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t02.png",
+  "name": "isabella-gallery-t02",
+  "slot": "gallery",
+  "seed": 84559009,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, black high-neck crop top, black miniskirt, sheer black pantyhose, (black cropped jacket with white fur trim:1.1), high heels, cowboy shot, from below, walking out of a luxury boutique, many shopping bags, sunglasses, snow flurries, marble arcade, golden hour, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t03.png",
+  "name": "isabella-gallery-t03",
+  "slot": "gallery",
+  "seed": 1970336859,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, oversized white cashmere sweater, off-shoulder sweater, black shorts, sitting cross-legged on a sofa wrapped in a white blanket, peeking out, eating truffles from a gold box, movie light flickering, dark penthouse, night, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t04.png",
+  "name": "isabella-gallery-t04",
+  "slot": "gallery",
+  "seed": 894145935,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, sapphire blue sequin party dress, short dress, thin straps, high heels, sitting in the back seat of a limousine, legs crossed, champagne glass, city neon through the windows, night, bored glance, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t05.png",
+  "name": "isabella-gallery-t05",
+  "slot": "gallery",
+  "seed": 271056328,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, white silk blouse, high-waisted black trousers, gold earrings, backstage of a runway show, sitting in a makeup chair, makeup artist brushes around her, vanity bulbs, smug smile, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t06.png",
+  "name": "isabella-gallery-t06",
+  "slot": "gallery",
+  "seed": 1019466999,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, cream fur coat over black crop top, sheer black pantyhose, sunglasses on head, standing at a chocolatier shop counter, pointing at truffles behind the glass, excited eyes, warm shop light, snowy window, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t07.png",
+  "name": "isabella-gallery-t07",
+  "slot": "gallery",
+  "seed": 727753382,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, oversized white cashmere sweater, off-shoulder sweater, black shorts, morning, opening heavy curtains, squinting at bright winter sunlight, messy hair, tail fluffed up, penthouse bedroom, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t08.png",
+  "name": "isabella-gallery-t08",
+  "slot": "gallery",
+  "seed": 2124917616,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, pale blue satin evening gown, off-shoulder gown, long gloves, diamond earrings, dancing alone in an empty ballroom after a gala, twirling, gown flaring, chandeliers dimmed, moonlight through tall windows, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t09.png",
+  "name": "isabella-gallery-t09",
+  "slot": "gallery",
+  "seed": 493868904,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, black high-neck crop top, black miniskirt, sheer black pantyhose, (black cropped jacket with white fur trim:1.1), high heels, standing in a snowy street at night holding a clear umbrella, snowflakes, warm shop windows, pout, tail curled around her ankle, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t10.png",
+  "name": "isabella-gallery-t10",
+  "slot": "gallery",
+  "seed": 121755882,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, pale blue knit sweater dress, white scarf, sitting by a big fireplace in a ski chalet, mug of hot chocolate, feet up, cozy smile, warm firelight, snow outside the window, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t11.png",
+  "name": "isabella-gallery-t11",
+  "slot": "gallery",
+  "seed": 755139066,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, sapphire blue sequin party dress, short dress, thin straps, high heels, full body, dutch angle, dancing on a club dance floor, arms up, confetti, blue and gold lights, joyful grin, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t12.png",
+  "name": "isabella-gallery-t12",
+  "slot": "gallery",
+  "seed": 1818912205,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, white silk blouse, high-waisted black trousers, gold earrings, sitting at a cafe window table, latte art, macarons, reading a fashion magazine with her own face on the cover, smirk, snowy street outside, morning light, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t13.png",
+  "name": "isabella-gallery-t13",
+  "slot": "gallery",
+  "seed": 979011679,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, (sapphire blue bikini, gold rings:1.2), sitting on the edge of a heated rooftop pool, steam rising, snow falling, legs in the water, city skyline at dusk, warm pool lights, teasing smile, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t14.png",
+  "name": "isabella-gallery-t14",
+  "slot": "gallery",
+  "seed": 1991315500,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, (white one-piece swimsuit, high-cut:1.2), sunglasses, lying on a sun lounger by a tropical villa pool, cocktail, palm trees, bright summer sun, dappled shadows, lazy smile, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t15.png",
+  "name": "isabella-gallery-t15",
+  "slot": "gallery",
+  "seed": 852543498,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, (black lace lingerie, garter belt, thighhighs:1.2), kneeling on a velvet sofa, three tall mirrors behind her, dressing room, tissue paper and white boxes, warm lamp light, sultry look, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t16.png",
+  "name": "isabella-gallery-t16",
+  "slot": "gallery",
+  "seed": 1496383168,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, (sapphire blue lace lingerie:1.2), open white silk robe, standing by floor-to-ceiling windows at night, city lights, snow outside, looking back over her shoulder, tail curled, warm lamp, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t17.png",
+  "name": "isabella-gallery-t17",
+  "slot": "gallery",
+  "seed": 910348303,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, (white lace babydoll:1.2), lying on her stomach on a big white bed, kicking her feet, chin on hands, morning light through curtains, sleepy smile, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t18.png",
+  "name": "isabella-gallery-t18",
+  "slot": "gallery",
+  "seed": 346023870,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, (black bikini, gold chain belt:1.2), standing on a sunny beach, holding a sun hat on her head against the wind, turquoise sea, bright daylight, wide smile, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t19.png",
+  "name": "isabella-gallery-t19",
+  "slot": "gallery",
+  "seed": 1467725649,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, (pale blue silk lingerie, lace trim:1.2), white fur stole, sitting on the edge of a bathtub in a marble bathroom, steam, candles, rose petals, half-lidded eyes, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-gallery-t20.png",
+  "name": "isabella-gallery-t20",
+  "slot": "gallery",
+  "seed": 657370957,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:1>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, (white fur-trimmed lingerie, white thighhighs:1.2), sitting under a decorated christmas tree, gold ornaments, holding a gift box with a sapphire ribbon, playful smile, warm fairy lights, night, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3),",
+  "size": [
+   832,
+   1216
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-thumb-t01.png",
+  "name": "isabella-thumb-t01",
+  "slot": "thumb",
+  "seed": 1539534380,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:2.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, black off-shoulder top, bare shoulders, close-up, head tilt, half-lidded eyes, smug smirk, warm gold candlelight, dark background, diamond sparkles, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3), (hoodie, hood:1.2), (hand over mouth, covering mouth:1.2), (wide shot, full body:1.2),",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-thumb-t02.png",
+  "name": "isabella-thumb-t02",
+  "slot": "thumb",
+  "seed": 1065388581,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:2.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, white fur stole, bare shoulders, close-up, chin resting on hand, pout, sapphire blue rim light, dark background, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3), (hoodie, hood:1.2), (hand over mouth, covering mouth:1.2), (wide shot, full body:1.2),",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-thumb-t03.png",
+  "name": "isabella-thumb-t03",
+  "slot": "thumb",
+  "seed": 2056728034,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:2.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, black camisole, close-up, lying on her side, cheek on a white pillow, tail curled near her face, sleepy shy smile, soft moonlight, dark bedroom, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3), (hoodie, hood:1.2), (hand over mouth, covering mouth:1.2), (wide shot, full body:1.2),",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-thumb-t04.png",
+  "name": "isabella-thumb-t04",
+  "slot": "thumb",
+  "seed": 2116375984,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:2>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, black high-neck crop top, upper body, looking back over her shoulder, sharp smirk, warm amber backlight through her hair, dark city night bokeh, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3), (hoodie, hood:1.2), (hand over mouth, covering mouth:1.2), (wide shot, full body:1.2),",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-thumb-t05.png",
+  "name": "isabella-thumb-t05",
+  "slot": "thumb",
+  "seed": 666392010,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:2.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, (sapphire blue lace bra:1.1), open silk robe, close-up, biting her lower lip, flushed cheeks, warm pink lamp light, dark room, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3), (hoodie, hood:1.2), (hand over mouth, covering mouth:1.2), (wide shot, full body:1.2),",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-thumb-t06.png",
+  "name": "isabella-thumb-t06",
+  "slot": "thumb",
+  "seed": 1125026885,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:2.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, pale blue satin off-shoulder dress, close-up, tears on her cheeks, trembling smile, single warm spotlight, black background, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3), (hoodie, hood:1.2), (hand over mouth, covering mouth:1.2), (wide shot, full body:1.2),",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-thumb-t07.png",
+  "name": "isabella-thumb-t07",
+  "slot": "thumb",
+  "seed": 1619918634,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:2>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, cream fur coat, sunglasses lowered on her nose, upper body, peeking over her sunglasses, playful smirk, golden hour sunlight, dark snowy street behind, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3), (hoodie, hood:1.2), (hand over mouth, covering mouth:1.2), (wide shot, full body:1.2),",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-thumb-t08.png",
+  "name": "isabella-thumb-t08",
+  "slot": "thumb",
+  "seed": 1923077653,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:2.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, black choker, black top, close-up, split lighting, warm gold light and deep blue shadow, calm haughty stare, falling snow, black background, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3), (hoodie, hood:1.2), (hand over mouth, covering mouth:1.2), (wide shot, full body:1.2),",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-thumb-t09.png",
+  "name": "isabella-thumb-t09",
+  "slot": "thumb",
+  "seed": 486579328,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:2>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, white oversized sweater, off-shoulder, upper body, hugging her own fluffy tail, bashful smile, warm fireplace glow, dark cozy room, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3), (hoodie, hood:1.2), (hand over mouth, covering mouth:1.2), (wide shot, full body:1.2),",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "file": "D:\\Stable Diffusion Forge Neo\\webui\\outputs\\txt2img-images\\2026-12-09\\Isabella revival r01 picks\\isabella-thumb-t10.png",
+  "name": "isabella-thumb-t10",
+  "slot": "thumb",
+  "seed": 773302557,
+  "prompt": "<lora:748cmSDXL:0.9>, 748cmstyle, (artist:ratatatat74:0.5), (artist:cutesexyrobutts:0.4), (artist:nyantcha:0.3), (artist:j.k.:0.25), <lora:dark:0.25>, <lora:add-detail-xl:0.4>, masterpiece, best quality, amazing quality, very aesthetic, high resolution, ultra-detailed, absurdres, newest, detailed hair, detailed background, cinematic lighting, solo, <lora:d\\EnvyZoomSliderXL01:2.5>,\n<lora:Smooth_Booster_v5:0.33>, <lora:DynamicPoseIL2att_alpha1.0_rank4_noxattn_900steps:1.0>, <lora:se_v1_epic_style:0.4>, eps,\n\n1girl, solo, adult, mature female, snow leopard girl, (snow leopard ears:1.2), animal ears, (white hair:1.2), long hair, (hair over one eye:1.2), side bangs, (blue eyes:1.25), (light tan skin:1.1), (thick fluffy snow leopard tail, spotted tail:1.2), large breasts, narrow waist, wide hips, curvy, gold necklace, sapphire sequin dress, thin straps, close-up, holding a champagne coupe near her lips, wink, magenta club light, dark background, glitter, looking at viewer",
+  "negative": "lowres, (worst quality, low quality, bad quality:1.2), jpeg artifacts, text, logo, signature, watermark, username, bad anatomy, bad proportions, deformed, disfigured, malformed limbs, (bad hands, malformed hands, poorly drawn hands, fused fingers, extra fingers, missing fingers, four fingers, six fingers, extra digits, fewer digits:1.15), cropped, conjoined, (child, loli, aged down, flat chest:1.2), (black hair, blonde hair, short hair:1.2), (red eyes, green eyes, yellow eyes:1.1), (text on clothes, logo, graphic shirt:1.2), (nipples, pussy, nude, topless, bottomless:1.3), (hoodie, hood:1.2), (hand over mouth, covering mouth:1.2), (wide shot, full body:1.2),",
+  "size": [
+   1024,
+   1024
+  ]
+ }
+]
