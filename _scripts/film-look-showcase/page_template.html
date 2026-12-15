@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumi film look · other characters · r01</title>
+<meta name="claude:search" content="A picture review page for an art style test: the cinematic film look from a song animatic tried on five other characters, five scene ideas each with two takes. A heart and a note on every picture, a big viewer with arrows and swipe, and a Done button that folds a finished idea.">
+<style>
+/* VOICE: a dusty proof table. IDEA: a film strip per shot, its lyric under the number.
+   COLOUR: soot ground, Wren's hot pink star as accent, rust lines. TYPE: system serif lines, sans UI.
+   LAYOUT: one column; three takes across on PC, one on phone; sticky shot numbers on top. */
+:root{color-scheme:dark;--bg:#121010;--card:#1c1817;--line:#3a2c26;--ink:#f6efe9;--dim:#c2ada0;--pink:#ff5fa8;--ok:#72dfb0}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,.line{font-family:Georgia,"Times New Roman",serif}h1,h2{margin:0;line-height:1.15}
+header,.sec{padding:18px max(3vw,12px)}header p{max-width:70ch;color:var(--dim);margin:.5em 0 0}
+.wrap{max-width:1600px;margin:0 auto}
+nav{display:flex;gap:6px;overflow-x:auto;padding:9px max(3vw,12px);background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav a,#of{flex:none;color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;padding:7px 11px;border-radius:999px;border:1px solid var(--line);background:transparent}
+nav a.fin{color:var(--ok);border-color:var(--ok)}
+#of{border:1.5px solid var(--pink);cursor:pointer;font-family:inherit}body.onlyfav #of{background:var(--pink);color:#21091a}
+.sec{border-top:1px solid var(--line);padding-top:14px;padding-bottom:14px}
+summary{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary h2{font-size:22px}summary h2::before{content:'▾ ';color:var(--pink)}details:not([open]) h2::before{content:'▸ '}
+.line{flex:1;font-size:17px;font-style:italic;color:var(--dim)}
+details:not([open]) h2{font-size:15px}details:not([open]) .line{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:8ch}
+.dn{font:inherit;font-weight:800;font-size:13px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--ok);background:transparent;color:var(--ink);cursor:pointer}.dn.on{background:var(--ok);color:#0c1a12}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:12px}@media(max-width:1100px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.grid{grid-template-columns:minmax(0,1fr)}}
+figure{margin:0;position:relative;cursor:zoom-in;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;pointer-events:none}
+figcaption{font-size:13px;color:var(--dim);padding:5px 9px 7px}
+figure,#lb img,.hb,#lb button{-webkit-user-select:none;user-select:none;-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+.hb{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:2px solid #fff;background:rgba(10,8,14,.6);color:#fff;font-size:22px;cursor:pointer;padding:0}
+.hb.on,#lh.on{background:var(--pink);border-color:var(--pink)}figure.fav{border-color:var(--pink);box-shadow:0 0 0 2px var(--pink)}
+figure.hasn::after{content:'✎';position:absolute;left:8px;top:8px;background:rgba(10,8,14,.7);border-radius:8px;padding:2px 7px}
+body.onlyfav figure:not(.fav),body.onlyfav .sec:not(:has(.fav)){display:none}
+#lb{position:fixed;inset:0;z-index:20;background:#08060c;display:none;flex-direction:column}#lb.open{display:flex}
+#lb .sc{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:6px}#lb img{max-width:100%;max-height:100%;object-fit:contain;pointer-events:none}
+#lb .bar{display:flex;gap:8px;align-items:center;padding:8px 10px}#lc{flex:1;font-size:14px;line-height:1.3}
+#lb button{font:inherit;font-weight:800;min-height:46px;min-width:52px;border-radius:999px;border:1px solid #4a4260;background:var(--card);color:var(--ink);cursor:pointer;font-size:20px}
+#ll{text-align:center;padding:0 14px 6px;color:var(--dim);font-style:italic;font-family:Georgia,serif}
+textarea{font:16px/1.4 system-ui,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;margin:0 10px 10px;height:46px;resize:vertical}
+#toast{position:fixed;left:50%;bottom:74px;transform:translateX(-50%);z-index:30;background:var(--card);border:1px solid var(--pink);border-radius:999px;padding:9px 16px;font-size:14px;display:none;max-width:92vw}#toast.on{display:block}
+</style></head><body>
+<header><div class="wrap"><h1>Lumi's film look · other characters</h1>
+<p>Round 1, low-res. The same cinematic look as Lumi's animatic (Splash bold, film framing) on Milky, Mylene, Lupa, Hue and Luvielle: five scene ideas each, one camera idea per scene, two takes. <b>Tap ♥</b> on the looks you like (it saves by itself), tap a picture to see it big, and press <b>Done</b> to fold an idea. The hearts tell me which characters and camera ideas to take further.</p></div></header>
+<nav id="nav"></nav><main id="main"></main><div id="toast" role="status"></div>
+<div id="lb" role="dialog" aria-label="Picture"><div class="bar"><span id="lc"></span><button id="lh" aria-label="Like this picture">♥</button><button id="lx" aria-label="Close">✕</button></div><div class="sc" id="ls"><img id="li" alt=""></div><div id="ll"></div>
+<div class="bar"><button id="lp" aria-label="Previous">←</button><textarea id="lnote" placeholder="Note for this picture (optional)" aria-label="Note" style="flex:1;margin:0"></textarea><button id="ln" aria-label="Next">→</button></div></div>
+<script>
+{
+const S=/*DATA*/;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const flat=[];S.forEach(s=>s.imgs.forEach(im=>{im.sec=s;im.k=flat.length;flat.push(im)}));
+$('nav').innerHTML='<button id="of" type="button"></button>'+S.map(s=>`<a href="#s${s.n}" data-n="${s.n}">${s.n}</a>`).join('');
+$('main').innerHTML=S.map(s=>`<section class="sec" id="s${s.n}"><div class="wrap"><details open data-n="${s.n}"><summary><h2>${s.n} ${esc(s.name)}</h2><span class="line">${esc(s.line)}</span><button class="dn" type="button">Done ✓</button></summary><div class="grid">${s.imgs.map(im=>`<figure data-k="${im.k}" data-id="${im.id}"><img loading="lazy" src="img/${im.id}.jpg" width="1024" height="576" alt="Shot ${s.n} take ${im.take}"><button class="hb" type="button" aria-label="Like this picture">♥</button><figcaption>${s.n} ${esc(s.name)} · take ${im.take}</figcaption></figure>`).join('')}</div></details></div></section>`).join('');
+const hearts=new Set(),notes={},done=new Set();let db=null,cur=null;
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(e.t);e.t=setTimeout(()=>e.classList.remove('on'),3000)};
+const label=()=>{const n=flat.filter(i=>hearts.has(i.id)).length;$('of').textContent=document.body.classList.contains('onlyfav')?`Show all (♥ ${n})`:`♥ My picks (${n})`};
+const paint=()=>{document.querySelectorAll('figure').forEach(f=>{const id=f.dataset.id;f.classList.toggle('fav',hearts.has(id));f.querySelector('.hb').classList.toggle('on',hearts.has(id));f.classList.toggle('hasn',!!(notes[id]||'').trim())});if(cur!=null)$('lh').classList.toggle('on',hearts.has(flat[cur].id));label()};
+const paintDone=n=>{const on=done.has(n),d=document.querySelector(`details[data-n="${n}"]`);d.querySelector('.dn').classList.toggle('on',on);d.open=!on;document.querySelector(`nav a[data-n="${n}"]`).classList.toggle('fin',on)};
+const chain={};
+const save=(path,val)=>{if(!db){toast('Not saved: open this page signed in to Claude');return Promise.resolve()}return chain[path]=(chain[path]||Promise.resolve()).then(()=>val?db.doc(path).set(val):db.doc(path).delete()).catch(()=>toast('Not saved, try again'))};
+const toggle=id=>{const on=!hearts.has(id);on?hearts.add(id):hearts.delete(id);paint();save('picks/'+id,on?{on:true,at:Date.now()}:null)};
+const show=()=>{const im=flat[cur];$('li').src=`img/${im.id}.jpg`;$('lc').textContent=`${im.sec.n} ${im.sec.name} · take ${im.take}  (${cur+1}/${flat.length})`;$('ll').textContent=im.sec.line;$('lnote').value=notes[im.id]||'';paint()};
+const step=d=>{const only=document.body.classList.contains('onlyfav');let k=0;do{cur=(cur+d+flat.length)%flat.length}while(only&&!hearts.has(flat[cur].id)&&++k<flat.length);show()};
+const close=()=>{$('lb').classList.remove('open');cur=null};
+$('main').addEventListener('click',e=>{const b=e.target.closest('.dn');if(b){e.preventDefault();const n=b.closest('details').dataset.n,on=!done.has(n);on?done.add(n):done.delete(n);paintDone(n);save('done/'+n,on?{on:true,at:Date.now()}:null);return}
+ const f=e.target.closest('figure');if(!f)return;if(e.target.closest('.hb')){toggle(f.dataset.id);return}cur=+f.dataset.k;$('lb').classList.add('open');show()});
+document.addEventListener('contextmenu',e=>{if(e.target.closest('figure,#ls'))e.preventDefault()});
+$('lx').onclick=close;$('lp').onclick=()=>step(-1);$('ln').onclick=()=>step(1);$('lh').onclick=()=>toggle(flat[cur].id);
+$('of').onclick=()=>{const on=document.body.classList.contains('onlyfav');if(!on&&!flat.some(i=>hearts.has(i.id))){toast('Tap the heart on a picture first');return}document.body.classList.toggle('onlyfav');label();scrollTo(0,0)};
+addEventListener('keydown',e=>{if(cur==null||e.target.id==='lnote')return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+let tx=null;$('ls').addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+$('ls').addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)step(d<0?1:-1);tx=null});
+const timers={};$('lnote').addEventListener('input',()=>{const id=flat[cur].id,t=$('lnote').value;notes[id]=t;paint();clearTimeout(timers[id]);timers[id]=setTimeout(()=>{delete timers[id];save('notes/'+id,t.trim()?{note:t,at:Date.now()}:null)},900)});
+label();
+(window.claude?claude.use('db'):Promise.resolve(null)).then(d=>{db=d;if(!db)return;
+ db.collection('picks').limit(500).onSnapshot(sn=>{hearts.clear();sn.docs.forEach(x=>hearts.add(x.id));paint()},()=>toast('Could not load your hearts'));
+ db.collection('notes').limit(500).onSnapshot(sn=>{sn.docs.forEach(x=>{if(!timers[x.id])notes[x.id]=(x.data()||{}).note||''});paint()},()=>{});
+ db.collection('done').limit(100).onSnapshot(sn=>{const there=new Set(sn.docs.map(x=>x.id));S.forEach(s=>{if(there.has(s.n)!==done.has(s.n)){there.has(s.n)?done.add(s.n):done.delete(s.n);paintDone(s.n)}})},()=>{});
+}).catch(()=>{});
+}
+</script>
+</body></html>
