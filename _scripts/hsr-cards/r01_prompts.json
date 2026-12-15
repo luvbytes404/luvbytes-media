@@ -1,0 +1,49 @@
+{
+ "round": "hsr-cards-r01",
+ "size": [1024, 1024],
+ "seeds_per_take": 3,
+ "lanes": {
+  "K": "Krea 2 Splash bold (the Lumi animatic / Milky vs Mimi fight 'Splash bold' recipe, STY['splash'] bluearch LoRA .8, latest turbo settings). Use the NL prompt. No 'anime' word.",
+  "H7": "Forge House Nova v13.5 + golden prompt + golden negative + gold action LoRA MID + HSR Official Art Style LoRA (civitai.com/models/1636274, Illustrious, no trigger) at 0.7. Use the TAGS prompt.",
+  "H10": "Same as H7 with the HSR LoRA at 1.0."
+ },
+ "negative_add": "text, letters, logo, watermark, signature, title, ui, frame, border",
+ "chars": {
+  "lumi": {
+   "nl": "a tall adult woman, glossy black skin like a starry night void covered in jagged glowing red cracks, long messy dark brown hair, black sclera with glowing red irises and small X-shaped pupils, six huge wings made of starfield and deep night sky, a red thorn halo floating above her head, a burning red core glowing in the centre of her chest, wearing a sleek high-collared long-sleeved glossy black bodysuit, fully covered",
+   "tags": "1girl, solo, mature female, tall, long hair, messy hair, brown hair, black sclera, red eyes, x-shaped pupils, glowing eyes, black skin, colored skin, glowing cracks, red cracks, black bodysuit, high collar, long sleeves, covered, six wings, multiple wings, starry wings, halo, red halo, thorns, glowing chest",
+   "wing_word": "six starfield wings",
+   "prop": "a red glitching knife whose blade is jagged red light breaking into pixels, held loosely low at her side",
+   "prop_tags": "holding knife, red knife, glitch"
+  },
+  "milky": {
+   "nl": "a very tall curvy adult woman, long fluffy white-silver hair breaking into red pixels at the ends, black sclera, right eye crimson with a slit pupil, left eye luminous white, small fangs, a crimson glass-like fracture over the left side of her face, golden antlers, a broken flickering red halo above her head, starlight wings, black and white maid dress with red glitch tears at the hem, black alloy tendrils with white plating rising behind her",
+   "tags": "1girl, solo, mature female, tall, curvy, long hair, fluffy hair, white hair, silver hair, red hair tips, pixelated hair, black sclera, heterochromia, red eye, white eye, slit pupils, fangs, cracked skin, red cracks on face, golden antlers, broken halo, red halo, starry wings, maid, maid headdress, black dress, white apron, torn dress, mechanical tentacles",
+   "wing_word": "starlight wings and the fan of black-and-white tendrils",
+   "prop": "a cracked white porcelain teacup spilling glowing red light instead of tea, held up in one hand",
+   "prop_tags": "holding cup, teacup, cracked, glowing liquid"
+  }
+ },
+ "concepts": [
+  {"id": "c1", "layout": "splash",
+   "nl": "square promo card composition, centred, upper body to thighs, {LOOK}, she leans toward the viewer and reaches one open hand straight at the camera with threads of glowing red light strung between her fingers, other hand near her chest, knowing half-lidded smile, looking at viewer, {WINGS} framing her, dark near-monochrome background of soft grey mist and black, one spot of red glow, floating holographic glass shards and tiny white stars, faint concentric ripple rings behind her, light leaks, anamorphic flare, empty dark space in the lower left corner",
+   "tags": "{TAGS}, upper body, cowboy shot, reaching towards viewer, foreshortening, outstretched hand, glowing threads, light particles, smile, half-closed eyes, looking at viewer, dark background, grey background, monochrome background, red theme, chromatic aberration, light leaks, sparkle"},
+  {"id": "c2", "layout": "wanted",
+   "nl": "perfectly symmetrical front view, centred, cowboy shot, {LOOK}, arms spread wide out to both sides, {WINGS} fanned out symmetrically behind her, head tilted slightly, confident smirk, looking straight at the viewer, dark charcoal grey background with huge faint shapes, cold desaturated palette with one red glow at her chest, dark empty band across the top quarter and the lower third",
+   "tags": "{TAGS}, symmetry, front view, cowboy shot, spread arms, outstretched arms, smirk, head tilt, looking at viewer, dark background, grey background, desaturated, red theme, dramatic lighting"},
+  {"id": "c3", "layout": "banner",
+   "nl": "low angle, {LOOK}, three-quarter back view as she looks over her shoulder at the viewer, hair blowing in the wind, {WINGS} arcing across the frame, standing in a vast black void above a horizon line of red light, one diagonal beam of pale light, volumetric haze, film grain, empty dark space on the left side",
+   "tags": "{TAGS}, from behind, looking back, looking at viewer, from below, wind, floating hair, void, horizon, red light, light rays, volumetric lighting"},
+  {"id": "c4", "layout": "splash",
+   "nl": "dynamic dutch angle, {LOOK}, floating in zero gravity, hair and clothes drifting upward, {PROP}, one palm pressed against an invisible pane of cracked glass that shatters into glowing red shards flying toward the camera, fierce wide grin, looking at viewer, black void with strong red rim light, {WINGS} spread, empty dark space in the lower left corner",
+   "tags": "{TAGS}, {PROP_TAGS}, dutch angle, floating, zero gravity, floating hair, broken glass, shattered glass, glass shards, hand on glass, grin, looking at viewer, black background, rim light, red theme"}
+ ],
+ "duo": {
+  "layout": "duo",
+  "concepts": [
+   {"id": "d1", "nl": "two tall adult women standing back to back, centred and symmetrical, cowboy shot, on the left {LUMI}, on the right {MILKY}, both looking at the viewer with matching small smiles, dark grey void, one red glow between them, empty dark space in the lower left corner"},
+   {"id": "d2", "nl": "two tall adult women, the white-haired one with golden antlers drapes an arm over the shoulders of the dark-haired one with black cracked skin, close together, upper body, both looking at the viewer, {MILKY} / {LUMI}, black void with red light leaks, holographic shards, empty dark space in the lower left corner"}
+  ],
+  "note": "Krea lane only for duo (Forge Couple is banned for revivals and tags mix looks). 3 seeds each."
+ }
+}
