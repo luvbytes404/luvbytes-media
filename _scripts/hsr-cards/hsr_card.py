@@ -376,17 +376,83 @@ def grain(img, rng_seed, amt=10):
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), "RGB")
 
 
-def cutout_for(img, path=None):
+def cutout_for(img, path=None, cache=None):
     if path and os.path.exists(path):
         return Image.open(path).convert("RGBA").resize(img.size).split()[-1]
+    if cache and os.path.exists(cache):
+        return Image.open(cache).convert("L").resize(img.size)
     try:
         from rembg import remove, new_session
-        sess = new_session("isnet-anime")
-        rgba = remove(img, session=sess)
-        return rgba.split()[-1]
+        global _SESS
+        try:
+            _SESS
+        except NameError:
+            _SESS = new_session("isnet-anime")
+        m = remove(img, session=_SESS).split()[-1]
+        if cache:
+            os.makedirs(os.path.dirname(cache) or ".", exist_ok=True)
+            m.save(cache)
+        return m
     except Exception as e:
         print("  (no cutout:", e, ")")
         return None
+
+
+def fit_font(path, txt, max_w, size, weight=600, spacing=0, min_size=20):
+    d = ImageDraw.Draw(Image.new("L", (8, 8)))
+    while size > min_size:
+        f = var_font(path, int(size), weight)
+        w = sum(d.textlength(ch, font=f) for ch in txt) + spacing * (len(txt) - 1) if spacing else d.textlength(txt, font=f)
+        if w <= max_w:
+            return f, size
+        size *= 0.94
+    return var_font(path, int(min_size), weight), min_size
+
+
+def mono_bg(img, mask, spot, S, keep=0.12, mist=(118, 120, 132)):
+    """background -> near-monochrome grey mist; character keeps its colour"""
+    a = np.asarray(img, dtype=np.int16)
+    gray = (a[..., 0] * 30 + a[..., 1] * 59 + a[..., 2] * 11) // 100
+    g3 = np.stack([gray] * 3, -1)
+    bg = a * keep + g3 * (1 - keep)
+    # lift into cool mist, compress contrast a little
+    bg = bg * 0.78 + np.array(mist) * 0.22 - 12
+    bg = np.clip(bg, 0, 255)
+    m = np.asarray(mask.filter(ImageFilter.GaussianBlur(3 * S)), dtype=np.float32)[..., None] / 255.0
+    out = a * m + bg * (1 - m)
+    return Image.fromarray(np.clip(out, 0, 255).astype(np.uint8), "RGB")
+
+
+def scrim(img, y0, y1, strength=0.78, side=None):
+    """dark gradient band from y0 (clear) to y1 (dark); side=l/r limits it to a corner"""
+    w, h = img.size
+    g = np.zeros((h, w), np.float32)
+    ys = np.arange(h, dtype=np.float32)
+    col = np.clip((ys - y0) / max(1, (y1 - y0)), 0, 1) ** 1.4 * strength
+    g[:] = col[:, None]
+    if side:
+        xs = np.arange(w, dtype=np.float32) / w
+        hor = np.clip((0.85 - xs) / 0.6, 0, 1) if side == "l" else np.clip((xs - 0.15) / 0.6, 0, 1)
+        g *= hor[None, :] ** 0.8
+    a = np.asarray(img, dtype=np.float32)
+    dark = np.array([5, 4, 9], np.float32)
+    out = a * (1 - g[..., None]) + dark * g[..., None]
+    return Image.fromarray(out.astype(np.uint8), "RGB")
+
+
+def coverage(mask, box):
+    if mask is None:
+        return 0.5
+    return float(np.asarray(mask.crop(tuple(int(v) for v in box)), dtype=np.float32).mean() / 255.0)
+
+
+def behind(img, layer_rgb_fn, mask):
+    """draw something, then put the character back on top"""
+    top = img.copy()
+    img = layer_rgb_fn(img)
+    if mask is not None:
+        img = Image.composite(top, img, mask)
+    return img
 
 
 # ---------- layouts ----------
@@ -397,87 +463,106 @@ def build(card):
     S = size / 1024
     rng = random.Random(card.get("seed", 1))
     src = Image.open(card["src"]).convert("RGB")
-    # centre-crop to square
     w, h = src.size
     s = min(w, h)
     cx = card.get("crop_x", 0.5)
     left = int((w - s) * cx)
-    src = src.crop((left, (h - s) // 2, left + s, (h - s) // 2 + s)).resize((size, size), Image.LANCZOS)
-    plate = src
+    plate = src.crop((left, (h - s) // 2, left + s, (h - s) // 2 + s)).resize((size, size), Image.LANCZOS)
     lay = card.get("layout", "splash")
     spot, spot2 = ch["spot"], ch["spot2"]
-    if card.get("grade", True):
-        img = grade(plate, spot, S)
-    else:
-        img = plate.copy()
     W = H = size
+    mask = cutout_for(plate, card.get("cutout"), card.get("mask_cache"))
+    img = mono_bg(plate, mask, spot, S, keep=card.get("bg_keep", 0.14)) if mask is not None else grade(plate, spot, S)
+    # spot glow behind her + ripples, on the background only
+    def bgfx(im):
+        im = ripples(im, (W * .5, H * .42), S)
+        im = light_leak(im, spot, (W * .5, H * .5), 300 * S, card.get("glow", .32))
+        return im
+    img = behind(img, bgfx, mask)
+    img = light_leak(img, spot, (W * .95, H * .06), 230 * S, .38)
+    img = light_leak(img, spot2, (W * .03, H * .97), 200 * S, .25)
 
     if lay == "wanted":
-        mask = cutout_for(plate, card.get("cutout"))
-        # giant back word, partly hidden behind the character
-        fw = var_font(F_TITLE, int(230 * S), 800)
-        back = text_layer((W, H), ch["back"], fw, (W / 2, 330 * S), "ms", spacing=int(-6 * S))
-        stone = Image.new("RGB", (W, H), (196, 194, 204))
-        shade = Image.linear_gradient("L").resize((W, H)).point(lambda v: 60 + v // 2)
-        stone = ImageChops.multiply(stone, Image.merge("RGB", [shade] * 3))
-        bw = Image.composite(stone, img, back.point(lambda v: int(v * .92)))
-        img = Image.composite(img, bw, mask) if mask is not None else Image.blend(img, bw, .55)
-        img = light_leak(img, spot, (W * .5, H * .78), 330 * S, .55)
-        img = particles(img, ch["particles"], ch["holo"], rng, S, avoid=True, count=46)
-        img = glyph_row(img, ch["glyphs"], 70 * S, S, spot)
-        # name, centre-low, crossed by a flare
-        fn = var_font(F_TITLE, int(168 * S if len(ch["name"]) <= 6 else 104 * S), 600)
-        ny = H * .76
+        def word(im):
+            fw, sz = fit_font(F_TITLE, ch["back"], W * .95, 260 * S, 800, spacing=int(2 * S))
+            back = text_layer((W, H), ch["back"], fw, (W / 2, H * .36), "ms", spacing=int(2 * S))
+            stone = Image.new("RGB", (W, H), (210, 208, 218))
+            return Image.composite(stone, im, back.point(lambda v: int(v * .9)))
+        fmask = None
+        if mask is not None:
+            xs = np.abs(np.arange(W, dtype=np.float32) / W - .5)
+            band = np.clip((0.34 - xs) / 0.14, 0, 1)
+            fmask = Image.fromarray((np.asarray(mask, np.float32) * band[None, :]).astype(np.uint8), "L")
+        img = behind(img, word, fmask)
+        img = scrim(img, H * .55, H * .98, .85)
+        img = particles(img, ch["particles"], ch["holo"], rng, S, avoid=True, count=40)
+        img = glyph_row(img, ch["glyphs"], 58 * S, S, spot)
+        fn, sz = fit_font(F_TITLE, ch["name"], W * .62, 170 * S, 600, spacing=int(-2 * S))
+        ny = H * .72
         img = glitch_title(img, ch["name"], fn, (W / 2, ny), spot, rng, S, anchor="mm",
-                           spacing=int(-4 * S), face=(250, 214, 226), glow_amt=1.4)
-        img = flare(img, W * .52, ny - 6 * S, spot, S, length=420, angle=-24)
-        fb = var_font(F_TITLE, int(44 * S), 600)
-        img = glitch_title(img, "BOUNTY", fb, (60 * S, H - 150 * S), spot, rng, S, face=(205, 203, 212),
-                           glow_amt=.2, slices=0)
-        fnum = var_font(F_TITLE, int(118 * S), 700)
-        img = glitch_title(img, ch["bounty"], fnum, (W / 2, H - 22 * S), spot, rng, S, anchor="ms",
-                           face=(214, 212, 222), glow_amt=.25, slices=2)
+                           spacing=int(-2 * S), face=(252, 226, 234), glow_amt=1.5)
+        img = flare(img, W * .53, ny - 4 * S, spot, S, length=430, angle=-24)
+        fb = var_font(F_TITLE, int(40 * S), 600)
+        img = glitch_title(img, "BOUNTY", fb, (W * .06, H - 146 * S), spot, rng, S, face=(200, 198, 208),
+                           glow_amt=.15, slices=0)
+        fnum, _ = fit_font(F_TITLE, ch["bounty"], W * .9, 120 * S, 700)
+        img = glitch_title(img, ch["bounty"], fnum, (W / 2, H - 26 * S), spot, rng, S, anchor="ms",
+                           face=(212, 210, 220), glow_amt=.2, slices=2)
 
     elif lay in ("splash", "duo"):
-        img = ripples(img, (W * .5, H * .42), S)
-        img = light_leak(img, spot, (W * .92, H * .1), 300 * S, .6)
-        img = light_leak(img, spot2, (W * .05, H * .95), 260 * S, .45)
-        img = particles(img, ch["particles"], ch["holo"], rng, S, avoid=True, count=80)
-        img = hud(img, ch["hud"], rng, S, spot, corner="tr")
-        img = dot_grid(img, S, 40 * S, H - 250 * S)
-        big = 150 if len(ch["name"]) <= 5 else 92
-        fn = var_font(F_TITLE, int(big * S), 600)
-        ny = H - 118 * S
-        img = glitch_title(img, ch["name"], fn, (58 * S, ny), spot, rng, S, anchor="ls", spacing=int(2 * S))
-        fs = var_font(F_SUB, int(30 * S), 600)
-        img = glitch_title(img, ch["sub"], fs, (64 * S, ny + 44 * S), spot, rng, S, anchor="ls",
-                           spacing=int(9 * S), face=(220, 214, 226), glow_amt=.5, slices=0)
-        img = flare(img, 58 * S + 40 * S, ny - big * .62 * S, spot, S, length=200, angle=-12)
+        # put the name in the bottom corner the character covers least
+        cl = coverage(mask, (0, H * .7, W * .55, H))
+        cr = coverage(mask, (W * .45, H * .7, W, H))
+        side = card.get("title_side") or ("l" if cl <= cr else "r")
+        img = scrim(img, H * .5, H * .99, .82, side=side)
+        img = particles(img, ch["particles"], ch["holo"], rng, S, avoid=True, count=70)
+        img = hud(img, ch["hud"], rng, S, spot, corner="tr" if side == "l" else "tl")
+        x = 58 * S if side == "l" else W - 58 * S
+        an = "ls" if side == "l" else "rs"
+        img = dot_grid(img, S, (40 * S) if side == "l" else (W - 220 * S), H - 300 * S)
+        fn, sz = fit_font(F_TITLE, ch["name"], W * .58, 150 * S, 600, spacing=int(2 * S))
+        ny = H - 120 * S
+        img = glitch_title(img, ch["name"], fn, (x, ny), spot, rng, S, anchor=an, spacing=int(2 * S),
+                           face=(252, 238, 243), glow_amt=1.2)
+        fs, _ = fit_font(F_SUB, ch["sub"], W * .55, 30 * S, 600, spacing=int(9 * S))
+        img = glitch_title(img, ch["sub"], fs, (x + (6 * S if side == "l" else -6 * S), ny + 44 * S), spot, rng, S,
+                           anchor=an, spacing=int(9 * S), face=(222, 216, 228), glow_amt=.5, slices=0)
+        fx = x + (60 * S if side == "l" else -60 * S)
+        img = flare(img, fx, ny - sz * .62, spot, S, length=200, angle=-12)
 
     elif lay == "banner":
-        # gacha banner flavour: vertical name on the left, stars, limited tag, diagonal light
-        img = light_leak(img, spot, (W * .15, H * .5), 380 * S, .5)
+        cl = coverage(mask, (0, 0, W * .3, H))
+        cr = coverage(mask, (W * .7, 0, W, H))
+        left_side = card.get("title_side", "l" if cl <= cr else "r") == "l"
         lay2 = Image.new("L", (W, H), 0)
         d = ImageDraw.Draw(lay2)
         d.polygon([(W * .55, 0), (W * .68, 0), (W * .25, H), (W * .12, H)], fill=60)
-        img = screen(img, tint(blur_q(lay2, 30 * S), spot2))
-        img = particles(img, ch["particles"], ch["holo"], rng, S, avoid=True, count=60)
-        # vertical name
-        fn = var_font(F_TITLE, int(132 * S), 600)
+        img = behind(img, lambda im: screen(im, tint(blur_q(lay2, 30 * S), spot2)), mask)
+        img = scrim(img, H * .62, H * .99, .8, side="r" if left_side else "l")
+        img = particles(img, ch["particles"], ch["holo"], rng, S, avoid=True, count=55)
+        fn, _ = fit_font(F_TITLE, ch["name"], H * .62, 132 * S, 600, spacing=int(10 * S))
         tmp = Image.new("RGB", (H, W), 0)
-        tmp = glitch_title(tmp, ch["name"], fn, (H - 70 * S, 140 * S), spot, rng, S, anchor="ra", spacing=int(10 * S))
-        img = screen(img, tmp.rotate(90, expand=True))
+        tmp = glitch_title(tmp, ch["name"], fn, (H - 70 * S, 140 * S), spot, rng, S, anchor="ra",
+                           spacing=int(10 * S), face=(252, 238, 243))
+        rot = tmp.rotate(90, expand=True)
+        bb = rot.getbbox() or (0, 0, W, H)
+        piece = rot.crop((max(0, bb[0] - 40), 0, min(W, bb[2] + 40), H))
+        place = Image.new("RGB", (W, H), 0)
+        px = int(30 * S) if left_side else int(W - 30 * S - piece.size[0])
+        place.paste(piece, (px, 0))
+        img = screen(img, place)
         d = ImageDraw.Draw(img)
-        fst = font(F_SUB, int(40 * S))
+        bx = W - 300 * S if left_side else 60 * S
         for i in range(5):
-            star4(d, W - 300 * S + i * 52 * S, H - 120 * S, 18 * S, (255, 214, 120), thin=.3)
+            star4(d, bx + 20 * S + i * 52 * S, H - 120 * S, 18 * S, (255, 214, 120), thin=.3)
         fm = font(F_MONO, int(18 * S))
-        d.rectangle((W - 300 * S - 20 * S, H - 82 * S, W - 300 * S + 120 * S, H - 52 * S), fill=spot)
-        d.text((W - 300 * S - 8 * S, H - 67 * S), "LIMITED", font=fm, fill=(255, 255, 255), anchor="lm")
-        fs = var_font(F_SUB, int(30 * S), 600)
-        img = glitch_title(img, ch["sub"], fs, (W - 44 * S, H - 160 * S), spot, rng, S, anchor="rs",
+        d.rectangle((bx, H - 82 * S, bx + 140 * S, H - 52 * S), fill=spot)
+        d.text((bx + 12 * S, H - 67 * S), "LIMITED", font=fm, fill=(255, 255, 255), anchor="lm")
+        fs, _ = fit_font(F_SUB, ch["sub"], W * .5, 30 * S, 600, spacing=int(8 * S))
+        sx, san = (W - 44 * S, "rs") if left_side else (60 * S, "ls")
+        img = glitch_title(img, ch["sub"], fs, (sx, H - 160 * S), spot, rng, S, anchor=san,
                            spacing=int(8 * S), face=(232, 226, 236), glow_amt=.5, slices=0)
-        img = hud(img, ch["hud"][:2], rng, S, spot, corner="tr")
+        img = hud(img, ch["hud"][:2], rng, S, spot, corner="tr" if left_side else "tl")
 
     img = grain(img, card.get("seed", 1))
     os.makedirs(os.path.dirname(card["out"]) or ".", exist_ok=True)
