@@ -1,0 +1,13 @@
+# Jinx ⚠️ Crazy for YOU!: revival push (2026-12-18)
+THE GO: Viki in this thread, 2026-12-18 16:50 UTC "push the bot once ready", then her card tap "Yes, do the whole push" 18:24 UTC (covers GitHub copy, backup downloads, live save). Do not ask again.
+Janitor id a352b41f-c046-4880-b079-cb3d90c459f5. Route: Viki's OWN Chrome (Claude tab group, HTML box, never "Rich text"); she ticks Verify herself. Model: Evelyn Sin push (bots\Evelyn Sin Collector (revival)\push\PUSH.md). Run scripts\janitor-editor-smoke.cjs first. Backup already in bots\Jinx (revival)\push\live-backup-2026-12-18\.
+
+PUSH:
+- Bio = body.html here; its img\ pictures uploaded to Janitor media (folder "Jinx revival 2026-12-18"), local img/ links swapped for the media URLs. NO watermark on any picture (Viki). Ending = NEW two-server Milky ending (Astral Garden + Bizarre Botstravaganza, Ko-fi dropped, Viki 2026-12-18): ONE Milky picture, milky-discord.webp, pixel-identical to the shared hosted Discord Milky (gallery-v1\upload\shared\ending-milky-discord-584.webp): reuse that shared upload, don't re-upload. The ending gate expects TWO Milky pictures: for this Bio one 584x696 Discord Milky and NO Ko-fi Milky is correct; skip only that count check for this push, don't edit the gate file. Card strip: Bio opens with ONE picture + plain bold-italic quote <p> (already so). No audio player.
+- Personality = text\Personality.txt; Scenario = text\Scenario.txt.
+- Intros: 01 = the LIVE original, untouched (keep as is; intro01-live-reference.md is only a reference); 02 I Optimised the Draw, 03 I Knocked, 04 Nine Minutes, 05 The Chrome Bazaar from text\intros.md (body text only, without the "## ..." heading lines and the file header); 06 = "." . Card titles = those names.
+- THUMBNAIL/avatar = jinx-thumb-t02.png here (thin violet circuit frame; must pass janitor-ui\thumb-frame-gate.py).
+- Tags: keep the live tags. No "Smut" tag.
+- Lorebook: add ONE entry "Line Nine" from text\LOREBOOK_ADD.md to Jinx's own linked lorebook (the one about Jinx/Neovanta). Keep every other entry. The live backup saw an UNSAVED DRAFT in that lorebook that differs from live: if saving the new entry would also publish Viki's other draft changes, do NOT save the lorebook; finish the rest of the push and report what the draft differs in.
+KEEP: title, theme song (SoundCloud jinx-only-mine), intro 01, visibility and every setting Viki set herself.
+After save: read back (Bio, Personality, Scenario, 6 intros, avatar, lorebook entry), check live page on PC 1920 and phone 302 (screenshots push\live-push\), check My Characters card strip shows picture + quote. Report in under 150 words.
