@@ -29,3 +29,15 @@ Hires keep each draft's composition; no new defects. Checked from a contact shee
 - ren-t06: coat reads brown, whole frame orange.
 - ivo-t09: deep eye shadows read a little sinister.
 - gallery-t07: towel barely covering (SFW edge, known). gallery-t16: umbrella closed, no cat (known).
+
+## ChatGPT upgrade (2026-12-18, phase 2)
+Verbatim prompt, one chat per picture on chatgpt.com/images; raw takes in `gpt\_raw\`, kept take in `gpt\`, then 2x Anime6B + Glow (Light) -> `done\main\`.
+- card-t01: take 2 (follow-up: matte suit, sign -> wordless glyphs). Face/hair/eyes kept.
+- portrait-t02: take 2 (follow-up: badge blank). Ice-blue eyes as drawn.
+- about-t02: take 1 (cans have a glyph, no text).
+- sera-t01: take 2 (follow-up: apron + gloves matte, teal cast softened). Brown hair, glasses kept; apron tag blank.
+- ivo-t09: take 2 (follow-up: warmer, kinder eyes).
+- ren-t06: take 2 (follow-up: grey coat, orange cast toned down to cool night).
+- song-t03: take 2 (follow-up: hair back to silver-white, matte dress, blank polaroids).
+- thumb-t02: take 2 (follow-up: hair silver-white, hotter magenta, thin violet circuit border). thumb-frame-gate: FRAMED (0.88).
+No nipples/genitals on any (song + thumb chest crops checked). Sheet: `gpt-sheet.jpg`.
